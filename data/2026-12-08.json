@@ -1,0 +1,1104 @@
+{
+ "date": "2026-12-08",
+ "generated_at": "2026-12-08T15:25:59+08:00",
+ "sources": {
+  "hackernews": {
+   "items": [
+    {
+     "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+     "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+     "score": 212,
+     "comments": 98,
+     "author": "wglb",
+     "tags": [],
+     "desc": "",
+     "time": 1796694188,
+     "id": "50803268"
+    },
+    {
+     "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+     "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+     "score": 557,
+     "comments": 127,
+     "author": "acossta",
+     "tags": [],
+     "desc": "",
+     "time": 1796677586,
+     "id": "50800677"
+    },
+    {
+     "title": "Thank You HN: Six Years of Mathematics",
+     "url": "https://news.ycombinator.com/item?id=50798828",
+     "score": 880,
+     "comments": 95,
+     "author": "susam",
+     "tags": [],
+     "desc": "",
+     "time": 1796669169,
+     "id": "50798828"
+    },
+    {
+     "title": "Finding a zero-day RCE in Zoom's custom video codec",
+     "url": "https://mrbruh.com/zoom/",
+     "score": 150,
+     "comments": 21,
+     "author": "mtlynch",
+     "tags": [],
+     "desc": "",
+     "time": 1796693575,
+     "id": "50803168"
+    },
+    {
+     "title": "Ask HN: Is learning a waste of time?",
+     "url": "https://news.ycombinator.com/item?id=50797973",
+     "score": 584,
+     "comments": 505,
+     "author": "dylanhouli",
+     "tags": [],
+     "desc": "",
+     "time": 1796665056,
+     "id": "50797973"
+    },
+    {
+     "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+     "url": "https://zhoujingyu.com/nedo/",
+     "score": 84,
+     "comments": 10,
+     "author": "lnyan",
+     "tags": [],
+     "desc": "",
+     "time": 1796695403,
+     "id": "50803387"
+    },
+    {
+     "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+     "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+     "score": 237,
+     "comments": 74,
+     "author": "talboren",
+     "tags": [],
+     "desc": "",
+     "time": 1796678441,
+     "id": "50800830"
+    },
+    {
+     "title": "They are vibecoding in the field",
+     "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+     "score": 527,
+     "comments": 293,
+     "author": "nathanfig",
+     "tags": [],
+     "desc": "",
+     "time": 1796662854,
+     "id": "50797510"
+    },
+    {
+     "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+     "url": "https://news.ycombinator.com/item?id=50796504",
+     "score": 295,
+     "comments": 268,
+     "author": "nonethewiser",
+     "tags": [],
+     "desc": "",
+     "time": 1796657946,
+     "id": "50796504"
+    },
+    {
+     "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+     "url": "https://cohere.com/blog/transcribe-2",
+     "score": 337,
+     "comments": 101,
+     "author": "handfuloflight",
+     "tags": [],
+     "desc": "",
+     "time": 1796672994,
+     "id": "50799662"
+    },
+    {
+     "title": "From a 2000 Motorola T900 pager to an ESP32 Meshtastic node",
+     "url": "https://est900.com/writeup",
+     "score": 21,
+     "comments": 1,
+     "author": "titusblair",
+     "tags": [],
+     "desc": "",
+     "time": 1796498864,
+     "id": "50776954"
+    },
+    {
+     "title": "Small acts of kindness matter more than you think (2023)",
+     "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+     "score": 343,
+     "comments": 204,
+     "author": "NaOH",
+     "tags": [],
+     "desc": "",
+     "time": 1796661874,
+     "id": "50797321"
+    },
+    {
+     "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+     "url": "https://defyallchallenges.com/",
+     "score": 295,
+     "comments": 68,
+     "author": "blnkhz",
+     "tags": [],
+     "desc": "",
+     "time": 1796670684,
+     "id": "50799160"
+    },
+    {
+     "title": "Critical Vulnerability Chain in TeamViewer Clients",
+     "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+     "score": 547,
+     "comments": 148,
+     "author": "gaybees",
+     "tags": [],
+     "desc": "",
+     "time": 1796643317,
+     "id": "50793983"
+    },
+    {
+     "title": "Beyond the Theorem Economy",
+     "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
+     "score": 84,
+     "comments": 23,
+     "author": "jlev1",
+     "tags": [],
+     "desc": "",
+     "time": 1796687779,
+     "id": "50802424"
+    },
+    {
+     "title": "The life and times of \"Colorless green ideas sleep furiously\"",
+     "url": "https://thereader.mitpress.mit.edu/the-life-and-times-of-colorless-green-ideas-sleep-furiously/",
+     "score": 25,
+     "comments": 17,
+     "author": "comeagain",
+     "tags": [],
+     "desc": "",
+     "time": 1796687444,
+     "id": "50802361"
+    },
+    {
+     "title": "First footage of an anglerfish sucking prey into its toothed maw",
+     "url": "https://www.cbc.ca/lite/story/9.7447059",
+     "score": 84,
+     "comments": 21,
+     "author": "colinprince",
+     "tags": [],
+     "desc": "",
+     "time": 1796521805,
+     "id": "50780079"
+    },
+    {
+     "title": "Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows",
+     "url": "https://postbirdapp.com/",
+     "score": 49,
+     "comments": 12,
+     "author": "pavelevst",
+     "tags": [],
+     "desc": "",
+     "time": 1796694952,
+     "id": "50803342"
+    },
+    {
+     "title": "Let's Make a Theremin",
+     "url": "https://blog.coredump.cx/p/lets-make-a-theremin",
+     "score": 35,
+     "comments": 9,
+     "author": "surprisetalk",
+     "tags": [],
+     "desc": "",
+     "time": 1796687113,
+     "id": "50802312"
+    }
+   ]
+  },
+  "github": {
+   "items": [
+    {
+     "title": "wrong-nebula/sculta",
+     "url": "https://github.com/wrong-nebula/sculta",
+     "score": 13145,
+     "comments": 130,
+     "author": "wrong-nebula",
+     "tags": [
+      "Rust"
+     ],
+     "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+     "time": 1796234947,
+     "id": "1481116531"
+    },
+    {
+     "title": "larpcity/larp",
+     "url": "https://github.com/larpcity/larp",
+     "score": 10004,
+     "comments": 939,
+     "author": "larpcity",
+     "tags": [
+      "HLSL"
+     ],
+     "desc": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+     "time": 1796468959,
+     "id": "1484590534"
+    },
+    {
+     "title": "mxhm11cr/WSM",
+     "url": "https://github.com/mxhm11cr/WSM",
+     "score": 5253,
+     "comments": 59,
+     "author": "mxhm11cr",
+     "tags": [
+      "C++"
+     ],
+     "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+     "time": 1796200615,
+     "id": "1480450111"
+    },
+    {
+     "title": "HKUDS/Game-Anything",
+     "url": "https://github.com/HKUDS/Game-Anything",
+     "score": 2906,
+     "comments": 11,
+     "author": "HKUDS",
+     "tags": [
+      "JavaScript"
+     ],
+     "desc": "Game-Anything: Play Games. Learn Anything",
+     "time": 1796533955,
+     "id": "1485412935"
+    },
+    {
+     "title": "MiniMax-AI/MFlashKV",
+     "url": "https://github.com/MiniMax-AI/MFlashKV",
+     "score": 1948,
+     "comments": 4,
+     "author": "MiniMax-AI",
+     "tags": [
+      "C++"
+     ],
+     "desc": "",
+     "time": 1796451219,
+     "id": "1484365786"
+    },
+    {
+     "title": "luka0x12/Lyra",
+     "url": "https://github.com/luka0x12/Lyra",
+     "score": 1838,
+     "comments": 8,
+     "author": "luka0x12",
+     "tags": [
+      "Python"
+     ],
+     "desc": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+     "time": 1796244759,
+     "id": "1481287807"
+    },
+    {
+     "title": "xikhar/pixelcore",
+     "url": "https://github.com/xikhar/pixelcore",
+     "score": 1637,
+     "comments": 4,
+     "author": "xikhar",
+     "tags": [
+      "JavaScript"
+     ],
+     "desc": "An Agent Skill for making pixel art games and animations",
+     "time": 1796345557,
+     "id": "1482853152"
+    },
+    {
+     "title": "google-deepmind/formal-papers",
+     "url": "https://github.com/google-deepmind/formal-papers",
+     "score": 1323,
+     "comments": 37,
+     "author": "google-deepmind",
+     "tags": [
+      "Lean"
+     ],
+     "desc": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
+     "time": 1796404494,
+     "id": "1483794163"
+    },
+    {
+     "title": "MiniMax-AI/MiniMax-M4",
+     "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+     "score": 1202,
+     "comments": 4,
+     "author": "MiniMax-AI",
+     "tags": [],
+     "desc": "",
+     "time": 1796281526,
+     "id": "1481773725"
+    },
+    {
+     "title": "RX-003/g1-multiline-research",
+     "url": "https://github.com/RX-003/g1-multiline-research",
+     "score": 1128,
+     "comments": 3,
+     "author": "RX-003",
+     "tags": [
+      "Python"
+     ],
+     "desc": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
+     "time": 1796310472,
+     "id": "1482299968"
+    },
+    {
+     "title": "atomsprout/vphone-windows",
+     "url": "https://github.com/atomsprout/vphone-windows",
+     "score": 1102,
+     "comments": 3,
+     "author": "atomsprout",
+     "tags": [
+      "PowerShell"
+     ],
+     "desc": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
+     "time": 1796524622,
+     "id": "1485318130"
+    },
+    {
+     "title": "datawhalechina/how-agentic",
+     "url": "https://github.com/datawhalechina/how-agentic",
+     "score": 998,
+     "comments": 3,
+     "author": "datawhalechina",
+     "tags": [
+      "Python"
+     ],
+     "desc": "📚 《从零开始设计智能体》",
+     "time": 1796382047,
+     "id": "1483386487"
+    },
+    {
+     "title": "DimitriFourny/vibeOS",
+     "url": "https://github.com/DimitriFourny/vibeOS",
+     "score": 875,
+     "comments": 3,
+     "author": "DimitriFourny",
+     "tags": [
+      "Rust"
+     ],
+     "desc": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
+     "time": 1796370042,
+     "id": "1483184272"
+    },
+    {
+     "title": "EL4CTEO/rust-blender-mcp",
+     "url": "https://github.com/EL4CTEO/rust-blender-mcp",
+     "score": 832,
+     "comments": 11,
+     "author": "EL4CTEO",
+     "tags": [
+      "Rust"
+     ],
+     "desc": "Blender MCP, in Rust. 20x faster tool calls.",
+     "time": 1796326396,
+     "id": "1482595583"
+    },
+    {
+     "title": "sarvarbekabdupattoyev/dictator-win",
+     "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+     "score": 819,
+     "comments": 0,
+     "author": "sarvarbekabdupattoyev",
+     "tags": [
+      "Python"
+     ],
+     "desc": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
+     "time": 1796297589,
+     "id": "1482049523"
+    },
+    {
+     "title": "nvdriver/nvdriver-windows",
+     "url": "https://github.com/nvdriver/nvdriver-windows",
+     "score": 796,
+     "comments": 36,
+     "author": "nvdriver",
+     "tags": [
+      "Rust"
+     ],
+     "desc": "The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-source driver for CUDA, Desktop & Gaming built on nvdriver",
+     "time": 1796259133,
+     "id": "1481474922"
+    },
+    {
+     "title": "VRonGitHub/RustCord",
+     "url": "https://github.com/VRonGitHub/RustCord",
+     "score": 697,
+     "comments": 114,
+     "author": "VRonGitHub",
+     "tags": [
+      "Rust"
+     ],
+     "desc": "Lightweight native Discord client for Windows, Linux and macOS, written in Rust. No Electron, no browser engine.",
+     "time": 1796234425,
+     "id": "1481107156"
+    },
+    {
+     "title": "huladabang/luci-theme-maofan",
+     "url": "https://github.com/huladabang/luci-theme-maofan",
+     "score": 683,
+     "comments": 21,
+     "author": "huladabang",
+     "tags": [
+      "JavaScript"
+     ],
+     "desc": "MaoFan（猫点饭）OpenWrt / ImmortalWrt 24.10+ 现代极简主题与家庭网络仪表盘",
+     "time": 1796218473,
+     "id": "1480781204"
+    },
+    {
+     "title": "BilibiliSponsorBlock/plugin",
+     "url": "https://github.com/BilibiliSponsorBlock/plugin",
+     "score": 682,
+     "comments": 5,
+     "author": "BilibiliSponsorBlock",
+     "tags": [
+      "TypeScript"
+     ],
+     "desc": "小电视空降助手（Re 复活版？）",
+     "time": 1796458906,
+     "id": "1484458695"
+    },
+    {
+     "title": "vercel-labs/tui",
+     "url": "https://github.com/vercel-labs/tui",
+     "score": 630,
+     "comments": 28,
+     "author": "vercel-labs",
+     "tags": [
+      "TypeScript"
+     ],
+     "desc": "Fast terminal apps in TypeScript, compiled to native",
+     "time": 1796434465,
+     "id": "1484189647"
+    }
+   ]
+  },
+  "v2ex": {
+   "items": [
+    {
+     "title": "未来丁克能有出路吗？",
+     "url": "https://www.v2ex.com/t/1262802",
+     "score": 0,
+     "comments": 202,
+     "author": "zhengqiang64",
+     "tags": [
+      "生活"
+     ],
+     "desc": "我和我老婆备孕了两年，一直没怀上。各项检查做了一遍，除了她有点卵巢早衰外，没有太大问题。结果做了三四次人受也没成功后。在去年下半年，开始做试管了。\r\n\r\n第一次试管没着床。第二次试管，成功怀上了。结果花了近两万保胎，结果还是没保住。检查了胚胎基因，说是胚胎染色体多了一条，这种情况会导致胎儿发育停止，仅千分之一的概率，1",
+     "time": 1796629613,
+     "id": "1262802"
+    },
+    {
+     "title": "送 50 个终身 Pro 码：把村驴家常菜谱做成了小程序「饭喜」，支持按预算一键配菜",
+     "url": "https://www.v2ex.com/t/1262841",
+     "score": 0,
+     "comments": 123,
+     "author": "limitlimiter",
+     "tags": [
+      "分享创造"
+     ],
+     "desc": "平时自己做饭一直跟着村驴老师的教程学，不翻车但有两个痛点：一是炒菜时手上有油，来回拖视频找“放几勺生抽”太麻烦；二是每天下班不知道吃啥，凑两三个菜还得自己算买菜花多少钱。\r\n\r\n于是业余时间写了微信小程序 **饭喜**，主打两件事：\r\n\r\n1. **370 道村驴同源菜谱（分步实拍图 + 精准用量）**\r\n   每道菜",
+     "time": 1796636970,
+     "id": "1262841"
+    },
+    {
+     "title": "apple 真黑啊。 光上架 app 就要 688 了。一点都不给个人开发者活路啊",
+     "url": "https://www.v2ex.com/t/1262946",
+     "score": 0,
+     "comments": 90,
+     "author": "programMrxu",
+     "tags": [
+      "Apple"
+     ],
+     "desc": "",
+     "time": 1796693601,
+     "id": "1262946"
+    },
+    {
+     "title": "习惯用 cli 是原罪吗？",
+     "url": "https://www.v2ex.com/t/1262948",
+     "score": 0,
+     "comments": 81,
+     "author": "EchoWhale",
+     "tags": [
+      "程序员"
+     ],
+     "desc": "已经在 v 站看看到多次了，只要说到 cli 就要被扣上装逼的帽子。\r\n不知道这些人曾经受到过什么心理创伤。\r\n\r\n服务器、软路由很多都是没有 gui 环境的， 管理它们大部分都只能用 terminal，从而也就会想使用终端管理自己的电脑，这是很自然的习惯延续。\r\n\r\n每个人都有自己的习惯，谁也没有强迫谁。 看到别人喜",
+     "time": 1796693870,
+     "id": "1262948"
+    },
+    {
+     "title": "身边有大龄女性么，55 岁以上未婚的，这样的女性退了休怎么生活",
+     "url": "https://www.v2ex.com/t/1262931",
+     "score": 0,
+     "comments": 67,
+     "author": "fly89",
+     "tags": [
+      "生活"
+     ],
+     "desc": "身边有大龄女性么，55 岁以上未婚的，这样的女性退了休怎么生活，以后年纪更大了谁来照顾。不必描述她与你的关系，只需要描述她的生活即可。\r\n\r\n身边有 37 岁还没成婚的亲戚，想从当前退休女性身上，了解下未来会如何。",
+     "time": 1796690704,
+     "id": "1262931"
+    },
+    {
+     "title": "为了放心下楼摸鱼，我做了一个 macOS 离席锁屏小工具 Slipout：锁屏不黑屏 + 支持展示 Claude Code / Codex / Gemini 工作进度（送 20 个激活码）",
+     "url": "https://www.v2ex.com/t/1262965",
+     "score": 0,
+     "comments": 59,
+     "author": "cokeaz",
+     "tags": [
+      "分享创造"
+     ],
+     "desc": "刚上班那会儿还不理解，为什么公司的老同志每天都要下楼转几圈；现在人到中年自己也成了老同志，总算理解了——坐时间长了腰疼、背疼、颈椎不舒服、还有眼酸，就想下去透透气溜达一圈放松放松。\r\n\r\n但长时间不在工位黑着一块大屏有时候不太好，直接把系统设成不息屏吧，人不在又怕别人误碰电脑或者瞄到微信和聊天窗口；再加上现在自己天天 ",
+     "time": 1796695588,
+     "id": "1262965"
+    },
+    {
+     "title": "大家对抗了这么久，还在坚持用 claude 吗",
+     "url": "https://www.v2ex.com/t/1262816",
+     "score": 0,
+     "comments": 49,
+     "author": "zhishi69",
+     "tags": [
+      "Claude"
+     ],
+     "desc": "封号越来越严重了，对抗的手段层出不穷，已经放弃 claude 了，gpt 又降智，现在用 dp 了，感觉都差不多了",
+     "time": 1796632579,
+     "id": "1262816"
+    },
+    {
+     "title": "AI 时代下，看着那帮混子同事都能写出像模像样的代码了，很无力",
+     "url": "https://www.v2ex.com/t/1263011",
+     "score": 0,
+     "comments": 48,
+     "author": "Rat3",
+     "tags": [
+      "职场话题"
+     ],
+     "desc": "以前，可能花了很多时间积累技术能力、理解底层原理、培养工程素养。同事和同事之间的能力差距，在实际产出上是比较容易被看出来的，现在明显差距正剧烈的缩小，约简单的产出体现的越明显",
+     "time": 1796702401,
+     "id": "1263011"
+    },
+    {
+     "title": "老婆天天打呼噜怎么办",
+     "url": "https://www.v2ex.com/t/1262796",
+     "score": 0,
+     "comments": 46,
+     "author": "yang59324",
+     "tags": [
+      "生活"
+     ],
+     "desc": "房子比较小，不太好分房住，她一睡着，很快就开始打呼噜，是一直打的那种，声音还特大",
+     "time": 1796628856,
+     "id": "1262796"
+    }
+   ]
+  },
+  "reddit": {
+   "items": []
+  },
+  "devto": {
+   "items": [
+    {
+     "title": "DEV Wrapped 2026: A Little Year-End Surprise for Our Community ❤️",
+     "url": "https://dev.to/hemapriya_kanagala/dev-wrapped-2026-a-little-year-end-surprise-for-our-community-16la",
+     "score": 197,
+     "comments": 71,
+     "author": "Hemapriya Kanagala",
+     "tags": [
+      "discuss",
+      "community",
+      "showdev",
+      "devto"
+     ],
+     "desc": "🎉 Try DEV Wrapped 2026: DEV Wrapped 2026   TL;DR  I built DEV Wrapped 2026, a little year-end recap...",
+     "time": 1796565017,
+     "id": "5198098"
+    },
+    {
+     "title": "Her AI Studio's year-end fundraiser is live, and we'd love your help!",
+     "url": "https://dev.to/heraistudio/her-ai-studios-year-end-fundraiser-is-live-and-wed-love-your-help-25ha",
+     "score": 87,
+     "comments": 7,
+     "author": "Jess Lee",
+     "tags": [
+      "ai",
+      "womenintech",
+      "arduino",
+      "community"
+     ],
+     "desc": "Back in June, @jenlooper announced a new nonprofit called Her AI Studio. I left a comment saying I'd...",
+     "time": 1796404451,
+     "id": "5185286"
+    },
+    {
+     "title": "What was your win this week?",
+     "url": "https://dev.to/devteam/what-was-your-win-this-week-2j2k",
+     "score": 123,
+     "comments": 80,
+     "author": "Jess Lee",
+     "tags": [
+      "weeklyretro"
+     ],
+     "desc": "👋👋👋👋 Looking back on your week -- what was something you're proud of? All wins count -- big or small...",
+     "time": 1796392800,
+     "id": "5077193"
+    },
+    {
+     "title": "is-kit Reached 200 Stars ⭐🎉 It's No Longer Just My Project!",
+     "url": "https://dev.to/necoz/is-kit-reached-200-stars-its-no-longer-just-my-project-4l5f",
+     "score": 166,
+     "comments": 59,
+     "author": "nyaomaru",
+     "tags": [
+      "typescript",
+      "opensource",
+      "webdev",
+      "frontend"
+     ],
+     "desc": "Hoi hoi!👋  YAAAAAY!!! 😸🎉🎉🎉 is-kit has reached 200 GitHub stars!! ⭐                                 ...",
+     "time": 1796233813,
+     "id": "5153695"
+    },
+    {
+     "title": "Congrats to November's MLH x DEV Writing Challenge Winner!",
+     "url": "https://dev.to/devteam/congrats-to-novembers-mlh-x-dev-writing-challenge-winner-293e",
+     "score": 78,
+     "comments": 11,
+     "author": "Jem",
+     "tags": [
+      "devchallenge",
+      "mlhacks",
+      "hackathon"
+     ],
+     "desc": "November's MLH x DEV Writing Challenge is a wrap! This is our way of celebrating MLH hackers who take...",
+     "time": 1796411985,
+     "id": "5185234"
+    },
+    {
+     "title": "DEVengers Pushing to the Theoretical Limits with Exclusive Early Access Organization Features on DEV!",
+     "url": "https://dev.to/devengers/devengers-pushing-to-the-theoretical-limits-with-exclusive-early-access-organization-features-on-m55",
+     "score": 86,
+     "comments": 13,
+     "author": "FrancisTRᴅᴇᴠ",
+     "tags": [
+      "discuss",
+      "community",
+      "css",
+      "showdev"
+     ],
+     "desc": "Hello everyone!  Some of you may already seen the message of the status of our...",
+     "time": 1796656245,
+     "id": "5199733"
+    },
+    {
+     "title": "Dev Opportunity Radar #28: $1M Equity-Free Startup Grants, OpenAI Foundation Fellowship, and Free Google Play x Unity Game Developer Program",
+     "url": "https://dev.to/devengers/dev-opportunity-radar-28-1m-equity-free-startup-grants-openai-foundation-fellowship-and-free-3h3e",
+     "score": 101,
+     "comments": 24,
+     "author": "Hemapriya Kanagala",
+     "tags": [
+      "discuss",
+      "community",
+      "opportunities",
+      "resources"
+     ],
+     "desc": "TL;DR  Welcome back to Dev Opportunity Radar! 💙  This is a weekly series where I share...",
+     "time": 1796408920,
+     "id": "5185831"
+    },
+    {
+     "title": "I built a VS Code extension to replace paid AI coding agents by exploiting free chatbots 😈",
+     "url": "https://dev.to/necoz/i-built-a-vs-code-extension-to-replace-paid-ai-coding-agents-by-exploiting-free-chatbots-366d",
+     "score": 126,
+     "comments": 138,
+     "author": "EffessDev",
+     "tags": [
+      "ai",
+      "opensource",
+      "productivity",
+      "agents"
+     ],
+     "desc": "Here's a simplified look at what happens behind the scenes when an AI agent works:   You type a...",
+     "time": 1796384186,
+     "id": "5160772"
+    },
+    {
+     "title": "Has an AI Agent Ever Deleted Your Data? Tell Us What Happened",
+     "url": "https://dev.to/codenewbie/has-an-ai-agent-ever-deleted-your-data-tell-us-what-happened-4j9a",
+     "score": 26,
+     "comments": 11,
+     "author": "Lauren Lee👩🏼‍💻",
+     "tags": [
+      "codenewbie",
+      "ai",
+      "beginners",
+      "database"
+     ],
+     "desc": "Hi friends! 👋  Raise your hand if an AI agent has ever done something to your data that made your...",
+     "time": 1796393423,
+     "id": "5183219"
+    },
+    {
+     "title": "The latent heat of developer tools",
+     "url": "https://blog.mlh.com/the-latent-heat-of-developer-tools-529b",
+     "score": 26,
+     "comments": 1,
+     "author": "Matthew Revell",
+     "tags": [
+      "devtools",
+      "devrel",
+      "productivity",
+      "programming"
+     ],
+     "desc": "Switching out parts in your developer stack can be expensive. Sure, agentic coding makes it faster...",
+     "time": 1796652685,
+     "id": "5206351"
+    },
+    {
+     "title": "Necoz Has 53 Cats and Still No House!! 🐈💥",
+     "url": "https://dev.to/necoz/necoz-has-53-cats-and-still-no-house-2j8b",
+     "score": 102,
+     "comments": 24,
+     "author": "nyaomaru",
+     "tags": [
+      "necoz",
+      "opensource",
+      "community",
+      "watercooler"
+     ],
+     "desc": "Hoi hoi! 😸  It's Sinterklaas season here in the Netherlands! 🎅🎁  Apparently, Sinterklaas brought us...",
+     "time": 1796560242,
+     "id": "5192715"
+    },
+    {
+     "title": "I Wanted to Build Something Using AI... So I Made a Ninja Game That Learns From You",
+     "url": "https://dev.to/necoz/i-wanted-to-build-something-using-ai-so-i-made-a-ninja-game-that-learns-from-you-2dpn",
+     "score": 102,
+     "comments": 93,
+     "author": "Puneet Kumar Mishra",
+     "tags": [
+      "ai",
+      "buildinpublic",
+      "opensource",
+      "javascript"
+     ],
+     "desc": "Yo Developers!!  So, a few days ago, I was thinking about building something using AI.  I didn't want...",
+     "time": 1796473356,
+     "id": "5190773"
+    },
+    {
+     "title": "🐾 DEV Pet Corner #9: Show Us Your Pets!",
+     "url": "https://dev.to/hemapriya_kanagala/dev-pet-corner-9-show-us-your-pets-pn9",
+     "score": 89,
+     "comments": 18,
+     "author": "Hemapriya Kanagala",
+     "tags": [
+      "discuss",
+      "community",
+      "watercooler",
+      "pets"
+     ],
+     "desc": "TL;DR  DEV Pet Corner is back for another Sunday! It's a weekly series where we take a little break...",
+     "time": 1796581187,
+     "id": "5199491"
+    },
+    {
+     "title": "The Third Cup: A Place to Land",
+     "url": "https://dev.to/thethirdcup/the-third-cup-a-place-to-land-2kec",
+     "score": 115,
+     "comments": 52,
+     "author": "xulingfeng",
+     "tags": [
+      "discuss",
+      "career",
+      "programming",
+      "testing"
+     ],
+     "desc": "A quiet afternoon, a delayed release, and a few questions left for another cup.              The...",
+     "time": 1796289258,
+     "id": "5174043"
+    },
+    {
+     "title": "How I Turned Gemini Neon Into a Full Video Production Pipeline",
+     "url": "https://dev.to/googleai/how-i-turned-gemini-neon-into-a-full-video-production-pipeline-2k85",
+     "score": 42,
+     "comments": 13,
+     "author": "Patrick Kelly",
+     "tags": [
+      "ai",
+      "googlecloud",
+      "gemini",
+      "agents"
+     ],
+     "desc": "Part of my job as a staff engineer at Google Cloud is creating content: videos, blogs, and...",
+     "time": 1796312437,
+     "id": "5176728"
+    }
+   ]
+  },
+  "lobsters": {
+   "items": [
+    {
+     "title": "The Tech Stack for My First Book",
+     "url": "https://refactoringenglish.com/blog/tech-stack-first-book/",
+     "score": 23,
+     "comments": 21,
+     "author": "mtlynch",
+     "tags": [
+      "programming"
+     ],
+     "desc": "",
+     "time": 1796637534,
+     "id": "kffzv8"
+    },
+    {
+     "title": "Sans AI reads fine to AI. It doesn't read at all to me",
+     "url": "https://xogium.me/sans-ai-reads-fine-to-ai",
+     "score": 48,
+     "comments": 25,
+     "author": "ettolrach",
+     "tags": [
+      "a11y"
+     ],
+     "desc": "",
+     "time": 1796628748,
+     "id": "zvdlk0"
+    },
+    {
+     "title": "Document Everything",
+     "url": "https://gracefulliberty.com/articles/document-everything/",
+     "score": 22,
+     "comments": 9,
+     "author": "liberty",
+     "tags": [
+      "practices"
+     ],
+     "desc": "",
+     "time": 1796630307,
+     "id": "y9vqdq"
+    },
+    {
+     "title": "Economics be damned",
+     "url": "https://blog.happyfellow.dev/economics-be-damned/",
+     "score": 25,
+     "comments": 35,
+     "author": "happyfellow",
+     "tags": [
+      "practices"
+     ],
+     "desc": "",
+     "time": 1796619616,
+     "id": "umppdv"
+    },
+    {
+     "title": "Yes, P-256 is probably cooked",
+     "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+     "score": 32,
+     "comments": 82,
+     "author": "dhruvp",
+     "tags": [
+      "security"
+     ],
+     "desc": "",
+     "time": 1796616204,
+     "id": "vjmkx5"
+    },
+    {
+     "title": "Finding a zero-day RCE in Zoom's custom video codec",
+     "url": "https://mrbruh.com/zoom/",
+     "score": 11,
+     "comments": 0,
+     "author": "mtlynch",
+     "tags": [
+      "security"
+     ],
+     "desc": "",
+     "time": 1796671781,
+     "id": "8fy0mt"
+    },
+    {
+     "title": "Modern cryptography is fast, so you have no excuse for continuing to use C and Assembly",
+     "url": "https://kerkour.com/rust-fast-cryptography",
+     "score": 9,
+     "comments": 12,
+     "author": "blainehansen",
+     "tags": [
+      "cryptography",
+      "rust"
+     ],
+     "desc": "",
+     "time": 1796653365,
+     "id": "2rjlel"
+    },
+    {
+     "title": "Unprivileged Linux TCP port hijack (CVE-2026-143532)",
+     "url": "https://agus.red/writeups/tcp-port-hijack/",
+     "score": 11,
+     "comments": 3,
+     "author": "hoistbypetard",
+     "tags": [
+      "linux",
+      "security"
+     ],
+     "desc": "",
+     "time": 1796659413,
+     "id": "cwtdvk"
+    },
+    {
+     "title": "Security incident follow-up",
+     "url": "https://hex.pm/blog/security-incident-follow-up",
+     "score": 26,
+     "comments": 1,
+     "author": "pushcx",
+     "tags": [
+      "elixir",
+      "erlang",
+      "gleam",
+      "security"
+     ],
+     "desc": "",
+     "time": 1796639149,
+     "id": "kyajp0"
+    },
+    {
+     "title": "How to Stop Generic Type Explosion in Rust",
+     "url": "https://edvong.com/stop-generic-type-explosion/",
+     "score": 11,
+     "comments": 1,
+     "author": "blainehansen",
+     "tags": [
+      "compilers",
+      "rust"
+     ],
+     "desc": "",
+     "time": 1796653691,
+     "id": "gx3op0"
+    },
+    {
+     "title": "What are you doing this week?",
+     "url": "https://lobste.rs/s/31am7r",
+     "score": 17,
+     "comments": 27,
+     "author": "caius",
+     "tags": [
+      "ask",
+      "programming"
+     ],
+     "desc": "<p>What are you doing this week? Feel free to share!</p>\n<p>Keep in mind it’s OK to do nothing at all, too.</p>\n",
+     "time": 1796625243,
+     "id": "31am7r"
+    },
+    {
+     "title": "If you use Tokio, you should override the default allocator",
+     "url": "https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service/",
+     "score": 10,
+     "comments": 1,
+     "author": "fanf",
+     "tags": [
+      "performance",
+      "rust"
+     ],
+     "desc": "",
+     "time": 1796661234,
+     "id": "vew2gy"
+    },
+    {
+     "title": "GitHub needs collective moderation primitives",
+     "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+     "score": 16,
+     "comments": 2,
+     "author": "yossarian",
+     "tags": [
+      "culture"
+     ],
+     "desc": "",
+     "time": 1796642910,
+     "id": "xjqjem"
+    },
+    {
+     "title": "Gödel’s letter to von Neumann",
+     "url": "https://www.cs.cmu.edu/~cdm/resources/GoedelvonNeumann.pdf",
+     "score": 5,
+     "comments": 1,
+     "author": "artem",
+     "tags": [
+      "math",
+      "pdf"
+     ],
+     "desc": "<p>“Namely, it would obviously mean that in spite of the undecidability of the Entscheidungsproblem, the mental work of a mathematician concerning Yes-or-No questions could be completely replaced by a machine. After all, one would simply have to\nchoose the natural number n so large that when the machine does not deliver a result, it makes\nno sense to think more about the problem”</p>\n",
+     "time": 1796678089,
+     "id": "7v6byd"
+    },
+    {
+     "title": "Practical recommendations from the NSA cryptography advisory",
+     "url": "https://hashman.ca/nsa-advisory/",
+     "score": 3,
+     "comments": 0,
+     "author": "twm",
+     "tags": [
+      "cryptography",
+      "security"
+     ],
+     "desc": "",
+     "time": 1796683040,
+     "id": "htwgu1"
+    }
+   ]
+  }
+ },
+ "crypto": [
+  {
+   "id": "bitcoin",
+   "name": "BTC 比特币",
+   "cny": 315729,
+   "change": -1.4802832988522763
+  },
+  {
+   "id": "ethereum",
+   "name": "ETH 以太坊",
+   "cny": 9562.61,
+   "change": -3.729827951655377
+  },
+  {
+   "id": "binancecoin",
+   "name": "BNB 币安币",
+   "cny": 2991.27,
+   "change": -3.1915501277178104
+  },
+  {
+   "id": "solana",
+   "name": "SOL",
+   "cny": 394.54,
+   "change": -4.471999437238929
+  },
+  {
+   "id": "ripple",
+   "name": "XRP 瑞波",
+   "cny": 5.27,
+   "change": -0.7388689835954697
+  },
+  {
+   "id": "dogecoin",
+   "name": "DOGE",
+   "cny": 0.323427,
+   "change": -3.12618850705131
+  },
+  {
+   "id": "cardano",
+   "name": "ADA 艾达",
+   "cny": 0.857521,
+   "change": -1.273834788619547
+  },
+  {
+   "id": "tron",
+   "name": "TRX 波场",
+   "cny": 1.78,
+   "change": 0.43760158917879227
+  }
+ ]
+}
