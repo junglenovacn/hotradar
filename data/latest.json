@@ -1,228 +1,228 @@
 {
- "date": "2026-12-14",
- "generated_at": "2026-12-14T17:51:42+08:00",
+ "date": "2026-12-15",
+ "generated_at": "2026-12-15T23:55:56+08:00",
  "sources": {
   "hackernews": {
    "items": [
     {
-     "title": "I’m leaving Canonical and planning to support open source software in Namibia",
-     "url": "https://vurt.org/articles/leaving-canonical/",
-     "score": 409,
-     "comments": 95,
-     "author": "lumpa",
-     "tags": [],
-     "desc": "",
-     "time": 1797204679,
-     "id": "50882876"
-    },
-    {
-     "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-     "url": "https://gravitylinux.org/blog/m4-release/",
-     "score": 545,
-     "comments": 241,
-     "author": "ADevWithAnIdea",
-     "tags": [],
-     "desc": "",
-     "time": 1797190798,
-     "id": "50880229"
-    },
-    {
-     "title": "Cryptography for normies – A brief primer on keys, tactics, and threats",
-     "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
-     "score": 29,
-     "comments": 7,
-     "author": "aghuang",
-     "tags": [],
-     "desc": "",
-     "time": 1796931170,
-     "id": "50843049"
-    },
-    {
-     "title": "Ask HN: What are you working on? (December 2026)",
-     "url": "https://news.ycombinator.com/item?id=50880426",
-     "score": 277,
-     "comments": 915,
-     "author": "david927",
-     "tags": [],
-     "desc": "",
-     "time": 1797191917,
-     "id": "50880426"
-    },
-    {
-     "title": "An Update from Woolworths Group",
-     "url": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident-update.html",
-     "score": 11,
-     "comments": 8,
-     "author": "geoffbp",
-     "tags": [],
-     "desc": "",
-     "time": 1797236291,
-     "id": "50887013"
-    },
-    {
-     "title": "Show HN: A logic puzzle game where you guide lasers with mirrors and portals",
-     "url": "https://lasergrid.app/?from=rd-hn2",
-     "score": 84,
-     "comments": 45,
-     "author": "tommygamedev",
-     "tags": [],
-     "desc": "",
-     "time": 1797003663,
-     "id": "50854572"
-    },
-    {
-     "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
-     "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
-     "score": 357,
-     "comments": 153,
-     "author": "leephillips",
-     "tags": [],
-     "desc": "",
-     "time": 1796918076,
-     "id": "50839932"
-    },
-    {
-     "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
-     "url": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
-     "score": 173,
-     "comments": 103,
-     "author": "vintagedave",
-     "tags": [],
-     "desc": "",
-     "time": 1796987324,
-     "id": "50851402"
-    },
-    {
-     "title": "Slatedb, Etcd in Rust",
-     "url": "https://github.com/slatedb/slatedb",
-     "score": 60,
-     "comments": 12,
-     "author": "jinqueeny",
-     "tags": [],
-     "desc": "",
-     "time": 1796593635,
-     "id": "50788156"
-    },
-    {
-     "title": "Loading the Dice in SQLite",
-     "url": "https://philipotoole.com/loading-the-dice-in-sqlite/",
-     "score": 8,
-     "comments": 0,
-     "author": "otoolep",
-     "tags": [],
-     "desc": "",
-     "time": 1796999277,
-     "id": "50853562"
-    },
-    {
-     "title": "First steps on a new server",
-     "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
-     "score": 532,
-     "comments": 247,
-     "author": "dalvrosa",
-     "tags": [],
-     "desc": "",
-     "time": 1797172094,
-     "id": "50876802"
-    },
-    {
-     "title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
-     "url": "https://colo.to/vtv.html",
-     "score": 84,
-     "comments": 13,
-     "author": "Eric_Gullichsen",
-     "tags": [],
-     "desc": "",
-     "time": 1797209148,
-     "id": "50883499"
-    },
-    {
-     "title": "Google Fi adds Verizon as a second 5G network",
-     "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
-     "score": 240,
+     "title": "Principles of Loop Engineering",
+     "url": "https://jonathannen.com/principles-of-loop-engineering/",
+     "score": 290,
      "comments": 173,
-     "author": "pcvetkovski",
+     "author": "goatley",
      "tags": [],
      "desc": "",
-     "time": 1797188183,
-     "id": "50879762"
+     "time": 1797334541,
+     "id": "50903585"
     },
     {
-     "title": "Ask HN: Best podcasts of 2026?",
-     "url": "https://news.ycombinator.com/item?id=50876124",
-     "score": 339,
-     "comments": 393,
-     "author": "adriancooney",
+     "title": "Perplexity: The Browser in the Agent API",
+     "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+     "score": 17,
+     "comments": 5,
+     "author": "gmays",
      "tags": [],
      "desc": "",
-     "time": 1797168142,
-     "id": "50876124"
+     "time": 1797347639,
+     "id": "50905922"
     },
     {
-     "title": "Native macOS on OnePlus Pad 2 Pro",
-     "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
-     "score": 190,
+     "title": "Polish Diacritics: How To?",
+     "url": "https://www.twardoch.com/download/polishhowto/index.html",
+     "score": 75,
+     "comments": 42,
+     "author": "pndy",
+     "tags": [],
+     "desc": "",
+     "time": 1797240061,
+     "id": "50887502"
+    },
+    {
+     "title": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
+     "url": "https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4",
+     "score": 88,
+     "comments": 27,
+     "author": "1659447091",
+     "tags": [],
+     "desc": "",
+     "time": 1797111983,
+     "id": "50870037"
+    },
+    {
+     "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+     "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+     "score": 789,
+     "comments": 370,
+     "author": "bigwheels",
+     "tags": [],
+     "desc": "",
+     "time": 1797295310,
+     "id": "50899404"
+    },
+    {
+     "title": "\"Christmascene\": A Christmas tree illuminated by quantum physics",
+     "url": "https://www.admin.ch/en/newnsb/zxLuwCDmpUy5",
+     "score": 22,
+     "comments": 0,
+     "author": "andsoitis",
+     "tags": [],
+     "desc": "",
+     "time": 1797092008,
+     "id": "50866753"
+    },
+    {
+     "title": "Skydive",
+     "url": "https://openai.com/index/meet-skydive/",
+     "score": 1574,
+     "comments": 1353,
+     "author": "amima",
+     "tags": [],
+     "desc": "",
+     "time": 1797274964,
+     "id": "50895017"
+    },
+    {
+     "title": "DeepSeek-v4.1-Flash-1214",
+     "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+     "score": 2279,
+     "comments": 966,
+     "author": "dares2573",
+     "tags": [],
+     "desc": "",
+     "time": 1797252017,
+     "id": "50889013"
+    },
+    {
+     "title": "This Weight Does Not Spark Joy",
+     "url": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/",
+     "score": 10,
+     "comments": 0,
+     "author": "hasheddan",
+     "tags": [],
+     "desc": "",
+     "time": 1797346442,
+     "id": "50905672"
+    },
+    {
+     "title": "The Xserve Raid Battery Module Has an iBook G3 Battery Inside",
+     "url": "https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/",
+     "score": 62,
+     "comments": 5,
+     "author": "exploraz",
+     "tags": [],
+     "desc": "",
+     "time": 1797333149,
+     "id": "50903429"
+    },
+    {
+     "title": "Ask HN: How do I stop getting dumber",
+     "url": "https://news.ycombinator.com/item?id=50906074",
+     "score": 7,
+     "comments": 3,
+     "author": "akapadia4",
+     "tags": [],
+     "desc": "",
+     "time": 1797348374,
+     "id": "50906074"
+    },
+    {
+     "title": "There's a difference between a programmer and vibecoder",
+     "url": "https://blog.404oops.com/theres-a-difference-between-a-programmer-and-vibecoder/",
+     "score": 57,
      "comments": 82,
-     "author": "subtlemuffins",
+     "author": "speckx",
      "tags": [],
      "desc": "",
-     "time": 1797195641,
-     "id": "50881180"
+     "time": 1797346948,
+     "id": "50905789"
     },
     {
-     "title": "A guide through civil court for people who show up alone",
-     "url": "https://free.law/justice-initiatives/litigant-portal/",
-     "score": 171,
-     "comments": 49,
-     "author": "mooreds",
+     "title": "How to get P-384 certificates from Let's Encrypt",
+     "url": "https://sslboard.com/blog/p384-certificates-lets-encrypt.md/",
+     "score": 224,
+     "comments": 86,
+     "author": "weddpros",
      "tags": [],
      "desc": "",
-     "time": 1797134915,
-     "id": "50872748"
+     "time": 1797002080,
+     "id": "50854178"
     },
     {
-     "title": "An Interactive HDD Simulator",
-     "url": "https://bitrotlab.com/hdd-simulator/",
-     "score": 50,
-     "comments": 21,
-     "author": "bitrotlab",
+     "title": "Technical Review at Oxide",
+     "url": "https://rfd.shared.oxide.computer/rfd/0801",
+     "score": 462,
+     "comments": 153,
+     "author": "steveklabnik",
      "tags": [],
      "desc": "",
-     "time": 1797000742,
-     "id": "50853857"
+     "time": 1797276333,
+     "id": "50895419"
     },
     {
-     "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
-     "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
-     "score": 363,
-     "comments": 150,
-     "author": "kotrys_bartas",
+     "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+     "url": "https://github.com/ds-kimi/keytremor",
+     "score": 421,
+     "comments": 136,
+     "author": "daRealDodo",
      "tags": [],
      "desc": "",
-     "time": 1797171278,
-     "id": "50876644"
+     "time": 1797281001,
+     "id": "50896804"
     },
     {
-     "title": "Opus and Sonnet keep breaking written rules in skills",
-     "url": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models",
-     "score": 208,
-     "comments": 150,
-     "author": "romania1",
+     "title": "Mecari – Japanese pronunciation and pitch accent predictor",
+     "url": "https://google.github.io/mecari/",
+     "score": 106,
+     "comments": 31,
+     "author": "glebm",
      "tags": [],
      "desc": "",
-     "time": 1797134006,
-     "id": "50872677"
+     "time": 1797086480,
+     "id": "50865952"
     },
     {
-     "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-     "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-     "score": 598,
-     "comments": 189,
-     "author": "xnx",
+     "title": "Kill Your Darlings: Your Network Edge Needs to Go",
+     "url": "https://taggart-tech.com/edge/",
+     "score": 178,
+     "comments": 87,
+     "author": "renehsz",
      "tags": [],
      "desc": "",
-     "time": 1797110318,
-     "id": "50869724"
+     "time": 1797299050,
+     "id": "50899866"
+    },
+    {
+     "title": "HashiCorp HCP Terraform is still down after the weekend",
+     "url": "https://status.hashicorp.com",
+     "score": 688,
+     "comments": 426,
+     "author": "Atreiden",
+     "tags": [],
+     "desc": "",
+     "time": 1797253139,
+     "id": "50889233"
+    },
+    {
+     "title": "No home",
+     "url": "https://ethanmarcotte.com/wrote/no-home/",
+     "score": 506,
+     "comments": 200,
+     "author": "mikhael",
+     "tags": [],
+     "desc": "",
+     "time": 1797272113,
+     "id": "50894248"
+    },
+    {
+     "title": "Gemini Agent",
+     "url": "https://gemini.google/overview/agent/",
+     "score": 597,
+     "comments": 294,
+     "author": "asdfologist",
+     "tags": [],
+     "desc": "",
+     "time": 1797268351,
+     "id": "50893169"
     }
    ]
   },
@@ -231,8 +231,8 @@
     {
      "title": "tiann/iDroid",
      "url": "https://github.com/tiann/iDroid",
-     "score": 12212,
-     "comments": 415,
+     "score": 13743,
+     "comments": 449,
      "author": "tiann",
      "tags": [
       "C++"
@@ -244,8 +244,8 @@
     {
      "title": "51bodila/all-uncensored-ai",
      "url": "https://github.com/51bodila/all-uncensored-ai",
-     "score": 6451,
-     "comments": 40,
+     "score": 6921,
+     "comments": 68,
      "author": "51bodila",
      "tags": [
       "Python"
@@ -255,23 +255,10 @@
      "id": "1491559010"
     },
     {
-     "title": "RitOnchain/awesome-claude-trading",
-     "url": "https://github.com/RitOnchain/awesome-claude-trading",
-     "score": 4542,
-     "comments": 19,
-     "author": "RitOnchain",
-     "tags": [
-      "Python"
-     ],
-     "desc": "Curated list of awesome Claude trading resources.",
-     "time": 1796727165,
-     "id": "1488329923"
-    },
-    {
      "title": "51bodila/quant-trading-math",
      "url": "https://github.com/51bodila/quant-trading-math",
-     "score": 3844,
-     "comments": 7,
+     "score": 3962,
+     "comments": 8,
      "author": "51bodila",
      "tags": [
       "Python"
@@ -281,47 +268,36 @@
      "id": "1490501084"
     },
     {
-     "title": "anshpay/simbox",
-     "url": "https://github.com/anshpay/simbox",
-     "score": 3244,
-     "comments": 11,
-     "author": "anshpay",
+     "title": "walidboulanouar/freefall",
+     "url": "https://github.com/walidboulanouar/freefall",
+     "score": 3564,
+     "comments": 173,
+     "author": "walidboulanouar",
      "tags": [
       "Python"
      ],
-     "desc": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
-     "time": 1796730560,
-     "id": "1488390077"
+     "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+     "time": 1797293015,
+     "id": "1497050842"
     },
     {
-     "title": "Misakago/banana-live2d-studio",
-     "url": "https://github.com/Misakago/banana-live2d-studio",
-     "score": 3180,
-     "comments": 48,
+     "title": "Misakago/langcore-live2d-studio",
+     "url": "https://github.com/Misakago/langcore-live2d-studio",
+     "score": 3416,
+     "comments": 53,
      "author": "Misakago",
      "tags": [
       "TypeScript"
      ],
-     "desc": "Banana Live2D Studio · Open-source WebGL2 avatar studio with local face tracking, physics, character packs and creation tools.",
+     "desc": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
      "time": 1796818642,
      "id": "1489850156"
     },
     {
-     "title": "QwenLM/Qwen-SVG",
-     "url": "https://github.com/QwenLM/Qwen-SVG",
-     "score": 3171,
-     "comments": 8,
-     "author": "QwenLM",
-     "tags": [],
-     "desc": "",
-     "time": 1796739015,
-     "id": "1488556006"
-    },
-    {
      "title": "RitOnchain/awesome-free-ai-apis",
      "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
-     "score": 2790,
-     "comments": 11,
+     "score": 2929,
+     "comments": 12,
      "author": "RitOnchain",
      "tags": [
       "Python"
@@ -333,8 +309,8 @@
     {
      "title": "ACE-Music/ACE-Music-V1-Flash",
      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-     "score": 2187,
-     "comments": 25,
+     "score": 2609,
+     "comments": 41,
      "author": "ACE-Music",
      "tags": [
       "Python"
@@ -344,23 +320,10 @@
      "id": "1492178819"
     },
     {
-     "title": "anomalyco/tear",
-     "url": "https://github.com/anomalyco/tear",
-     "score": 1756,
-     "comments": 15,
-     "author": "anomalyco",
-     "tags": [
-      "TypeScript"
-     ],
-     "desc": "Deterministic simulation and model-based testing. Verify your code.",
-     "time": 1796923655,
-     "id": "1491626650"
-    },
-    {
      "title": "anomalyco/blood",
      "url": "https://github.com/anomalyco/blood",
-     "score": 1673,
-     "comments": 9,
+     "score": 2003,
+     "comments": 10,
      "author": "anomalyco",
      "tags": [],
      "desc": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
@@ -368,22 +331,9 @@
      "id": "1493371032"
     },
     {
-     "title": "facebookresearch/universal-brain",
-     "url": "https://github.com/facebookresearch/universal-brain",
-     "score": 1575,
-     "comments": 32,
-     "author": "facebookresearch",
-     "tags": [
-      "Jupyter Notebook"
-     ],
-     "desc": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
-     "time": 1796807863,
-     "id": "1489654190"
-    },
-    {
      "title": "petergpt/cpp-3d-styles",
      "url": "https://github.com/petergpt/cpp-3d-styles",
-     "score": 1443,
+     "score": 1900,
      "comments": 2,
      "author": "petergpt",
      "tags": [
@@ -394,23 +344,36 @@
      "id": "1492916537"
     },
     {
-     "title": "erkamyaman/sleepytoken",
-     "url": "https://github.com/erkamyaman/sleepytoken",
-     "score": 1312,
-     "comments": 15,
-     "author": "erkamyaman",
+     "title": "anomalyco/tear",
+     "url": "https://github.com/anomalyco/tear",
+     "score": 1875,
+     "comments": 40,
+     "author": "anomalyco",
      "tags": [
-      "Rust"
+      "TypeScript"
      ],
-     "desc": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-     "time": 1796728064,
-     "id": "1488346047"
+     "desc": "Deterministic simulation and model-based testing. Verify your code.",
+     "time": 1796923655,
+     "id": "1491626650"
+    },
+    {
+     "title": "facebookresearch/universal-brain",
+     "url": "https://github.com/facebookresearch/universal-brain",
+     "score": 1663,
+     "comments": 35,
+     "author": "facebookresearch",
+     "tags": [
+      "Jupyter Notebook"
+     ],
+     "desc": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
+     "time": 1796807863,
+     "id": "1489654190"
     },
     {
      "title": "warpdotdev/open-factory-spec",
      "url": "https://github.com/warpdotdev/open-factory-spec",
-     "score": 1275,
-     "comments": 5,
+     "score": 1383,
+     "comments": 3,
      "author": "warpdotdev",
      "tags": [],
      "desc": "Open Factory Spec is an open, declarative specification for building software factories.",
@@ -420,20 +383,20 @@
     {
      "title": "maobao-ai/banana3-25d-parallax",
      "url": "https://github.com/maobao-ai/banana3-25d-parallax",
-     "score": 1122,
+     "score": 1269,
      "comments": 0,
      "author": "maobao-ai",
      "tags": [
       "Python"
      ],
-     "desc": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)",
+     "desc": "Turn ONE flat image into a 60fps 2.5D parallax reel with Nano Banana 3 native RGBA layers, Original Pixel Grafting (SSIM-verified), 6.3x multiprocess renderer & 5 camera presets.",
      "time": 1796833878,
      "id": "1490162767"
     },
     {
      "title": "51bodila/awesome-chatgpt-trading",
      "url": "https://github.com/51bodila/awesome-chatgpt-trading",
-     "score": 1018,
+     "score": 1106,
      "comments": 3,
      "author": "51bodila",
      "tags": [
@@ -444,22 +407,22 @@
      "id": "1493205784"
     },
     {
-     "title": "mikutyan4/P-Accept",
-     "url": "https://github.com/mikutyan4/P-Accept",
-     "score": 954,
-     "comments": 17,
-     "author": "mikutyan4",
+     "title": "huami1314/Facet",
+     "url": "https://github.com/huami1314/Facet",
+     "score": 978,
+     "comments": 50,
+     "author": "huami1314",
      "tags": [
-      "Python"
+      "Swift"
      ],
-     "desc": "Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agent Skill.",
-     "time": 1796718041,
-     "id": "1488161652"
+     "desc": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
+     "time": 1797075492,
+     "id": "1493835409"
     },
     {
      "title": "ShintoKosei/Opusetta",
      "url": "https://github.com/ShintoKosei/Opusetta",
-     "score": 857,
+     "score": 976,
      "comments": 1,
      "author": "ShintoKosei",
      "tags": [
@@ -470,10 +433,23 @@
      "id": "1493270971"
     },
     {
+     "title": "zhenbai123/GPT-code-video-skills",
+     "url": "https://github.com/zhenbai123/GPT-code-video-skills",
+     "score": 905,
+     "comments": 3,
+     "author": "zhenbai123",
+     "tags": [
+      "Python"
+     ],
+     "desc": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
+     "time": 1797062610,
+     "id": "1493660300"
+    },
+    {
      "title": "erick-hj010/vpngate-auto-sub",
      "url": "https://github.com/erick-hj010/vpngate-auto-sub",
-     "score": 840,
-     "comments": 1,
+     "score": 895,
+     "comments": 4,
      "author": "erick-hj010",
      "tags": [
       "Python"
@@ -481,140 +457,153 @@
      "desc": "把 VPN Gate 节点自动变成不断线的 Mihomo 订阅：定时刷新＋IP 排位＋自动换班",
      "time": 1796830168,
      "id": "1490085785"
+    },
+    {
+     "title": "Jaksenc/icon-design",
+     "url": "https://github.com/Jaksenc/icon-design",
+     "score": 864,
+     "comments": 0,
+     "author": "Jaksenc",
+     "tags": [
+      "Python"
+     ],
+     "desc": "One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch.",
+     "time": 1796857670,
+     "id": "1490551785"
+    },
+    {
+     "title": "seek0999v2/Polaris",
+     "url": "https://github.com/seek0999v2/Polaris",
+     "score": 800,
+     "comments": 0,
+     "author": "seek0999v2",
+     "tags": [
+      "JavaScript"
+     ],
+     "desc": "Free Fortnite companion app for Windows: today's item shop, a map of every chest and NPC, sprites, Infinite odds and patch changes read from the game files. No sign-in needed.",
+     "time": 1796894088,
+     "id": "1491065997"
     }
    ]
   },
   "v2ex": {
    "items": [
     {
-     "title": "提车了",
-     "url": "https://www.v2ex.com/t/1264402",
+     "title": "家主要购买烘干机，钱不多但是很让人生气啊",
+     "url": "https://www.v2ex.com/t/1264726",
      "score": 0,
-     "comments": 159,
-     "author": "zhe3953",
+     "comments": 155,
+     "author": "a2to",
      "tags": [
-      "汽车"
+      "生活"
      ],
-     "desc": "上次发帖是 2025 年 11 月 13 日，当时问各位 V 友买 BYD 还是大众。一年过去，最后选择了大众。感谢各位当时的建议。\r\n\r\nhttps://imgly.net/i/2026/12/14/87690122.jpg",
-     "time": 1797210386,
-     "id": "1264402"
+     "desc": "大家有见过那种衣服烘干机么，不是那种像洗衣机的，是一个无纺布的临时衣柜，里面放一个类似小太阳的设备吹暖气，这个衣柜也不大，一次放不了几件衣服烘干，真不明白直接放空调间不就好了么，一举两得，何必费那钱买设备又另外用电，京东上看了一下，评价购买的人还真不少，本人关注纯属无奈，东西不贵，但是感觉真是浪费啊！非常生气，给位老哥",
+     "time": 1797296934,
+     "id": "1264726"
     },
     {
-     "title": "纳指回撤 17% 后，定投和一次性买入怎么选？｜老倔驴分享",
-     "url": "https://www.v2ex.com/t/1264394",
+     "title": "银河定投纳指和买红利低波 ETF 的神，抽鼠标迈从 A7 V3 Pro",
+     "url": "https://www.v2ex.com/t/1264727",
      "score": 0,
-     "comments": 139,
-     "author": "laojuelv",
+     "comments": 137,
+     "author": "daxiaolian",
      "tags": [
       "推广"
      ],
-     "desc": "纳指刚从高点回撤了约 17%，「手里有笔钱，一次性买还是分批」这个问题又活了。\r\n\r\n之前我们说定投很科学( /t/1260807 )，这次要说：**手里有一笔钱，一次性买入大概率比定投赚得多。**\r\n\r\n定投摊低成本靠微笑曲线——先跌、多买份额、再涨回来。但纳指大多数时间不在跌，长期单边向上，微笑曲线根本不出现，分批",
-     "time": 1797208356,
-     "id": "1264394"
+     "desc": "最近红利低波 ETF 不错，纳指也是低位，可以开个银河买买纳指或者红利低波 ETF。\r\n这周抽鼠标迈从 A7 V3 PRO+\r\n⚠️回帖即可参与抽奖！\r\n⚠️大笑脸开户，股票基金 etf 最低费率，etf 低至“万 0.5 免五”，欢迎来开！\r\n⚠️大笑脸开户推荐：\r\nYH 证券：ETF 万 0.5 免 5 [etf ",
+     "time": 1797297209,
+     "id": "1264727"
     },
     {
-     "title": "这个月杠杆赚了 32.1W 刀，怎么运回国难住我了，特来请教",
-     "url": "https://www.v2ex.com/t/1264519",
+     "title": "AI 时代，人人都觉得自己行了感想",
+     "url": "https://www.v2ex.com/t/1264729",
      "score": 0,
-     "comments": 135,
-     "author": "ZhangCraig",
+     "comments": 112,
+     "author": "my1103",
      "tags": [
-      "问与答"
+      "职场话题"
      ],
-     "desc": "我已经很久不玩了，刚开始接触还是十年前，第一次接触 btc 还是 7000 左右人民币的时候，后来 18 年又玩了一阵，当时是冲这狗狗币去的，扔里点钱最后也没剩下啥，然后也就没管剩下的钱，这个月把剩下的钱直接梭哈 btc 了，现在着实已经回本，但不知道怎么把米运回国，我想着用币安 c2c 的方式，感觉这个是不是靠谱点？",
-     "time": 1797226698,
-     "id": "1264519"
+     "desc": "昨天下午组长和我面试了一个华东理工毕业 1 年多的后端开发，聊下来技术不咋地。但是始终 ai 词汇贯穿整个交谈过程。最后组长实在忍不了了，对着旁边拖地路过的阿姨问： 阿姨，你上次说你用 ai 给孙子做的网站咋样了？ 阿姨说： 挺好的，一下午就做好，孙子玩的可带劲。 然后组长回头说： 公司扫地的阿姨也会 ai，我们要的是",
+     "time": 1797297655,
+     "id": "1264729"
     },
     {
-     "title": "20261214 深圳买车买哪个油车还是电车？",
-     "url": "https://www.v2ex.com/t/1264437",
+     "title": "我在杭州吃过的 32 家最好吃的店",
+     "url": "https://www.v2ex.com/t/1264752",
      "score": 0,
-     "comments": 111,
-     "author": "webank2026",
+     "comments": 88,
+     "author": "tw93",
      "tags": [
-      "深圳"
+      "分享发现"
      ],
-     "desc": "# 目前深漂十几年了，从没摸过车，只是有驾照，想买个车\r\n## 看的有 rav4 和 宋 ultra 和 model y\r\n#### 需求是没有用车的地方，仅仅只是为了回老家过年拜年\r\n#### 深圳回老家 700km 左右，买电车怕充电好久，自己也没冲电固定车位\r\n#### 目前主推看了 rav4 落地龙华店 15.",
-     "time": 1797215417,
-     "id": "1264437"
+     "desc": "来杭州差不多 11 年了，一直喜欢做的一个事情就是周末去找各种好吃的，踩了不少坑，虽说是美食荒漠，但也发现了不少好吃的，刚好这几天好几个小伙伴让我分享一下杭州好吃的汇总，那我来整理一下，欢迎收藏，等你下次来杭州的时候可以来吃，当然也非常推荐你告诉我好吃的！\r\n\r\n![我在杭州吃过的 32 家最好吃的店，挑了 16 张这",
+     "time": 1797300687,
+     "id": "1264752"
     },
     {
-     "title": "随想：迈入共产主义的物理条件或许已经具备，但永远无法实现",
-     "url": "https://www.v2ex.com/t/1264490",
+     "title": "上架 deepseek-v4.1-flash-1214，送 ¥10 测试，全天闲时价",
+     "url": "https://www.v2ex.com/t/1264800",
      "score": 0,
-     "comments": 107,
-     "author": "Eathein",
+     "comments": 84,
+     "author": "aimuz",
      "tags": [
-      "随想"
+      "推广"
      ],
-     "desc": "首先，只看物理条件。也就是排除政治、竞争之类的东西，我们都先去掉。我们只看是否物理上是否已经可以实现**物质极大丰富使得人们各取所需**这个理想状态？我觉得已经可以实现个大概了。\r\n\r\n\r\n怎么实现：全人类一起都发自内心地把共产主义作为目标就实现了。\r\n\r\n\r\n具体怎么做：所有国家间的、各个领域内的、人与人之间的所有竞",
-     "time": 1797220510,
-     "id": "1264490"
+     "desc": "接上贴 https://v2ex.com/t/1264013\r\n\r\n自己 Vibe 的平台，需要各种复杂场景的测试，欢迎大家测试。\r\n\r\nhttps://beemesh.dev/\r\n\r\n现在有 deepseek、claude、gpt 的模型",
+     "time": 1797306984,
+     "id": "1264800"
     },
     {
-     "title": "美国针对 HuggingFace 和 Github 的 KYC 提案，可能是灭顶之灾？",
-     "url": "https://www.v2ex.com/t/1264395",
+     "title": "AI 时代已经没有人关注软件质量了吗？",
+     "url": "https://www.v2ex.com/t/1264768",
+     "score": 0,
+     "comments": 77,
+     "author": "yuancoder",
+     "tags": [
+      "程序员"
+     ],
+     "desc": "听说 RSCode 使用 rust 重构，性能非常好， 我下载最新版试了一下， 打开目录直接闪退 😂\r\n\r\nhttps://i.imgur.com/Z6a5tqt.png",
+     "time": 1797303613,
+     "id": "1264768"
+    },
+    {
+     "title": "临近年末突然被约谈了，被卡在试用期最后一个月，求助，要找律师么？",
+     "url": "https://www.v2ex.com/t/1264779",
      "score": 0,
      "comments": 76,
-     "author": "adrianzhang",
+     "author": "yunshangzhou",
      "tags": [
-      "互联网"
+      "职场话题"
      ],
-     "desc": "搜了一下站内无此话题的讨论。目的是为了打击开源 AI 模型，但手段是：HF 和 GH 的 KYC。Github 进行 KYC，极有可能迫使那些开发让我们访问互联网的各种协议（你肯定知道我在说什么）和客户端的开发者也 KYC，那么，这部分项目还怎么继续呢？好像还没有人意识到这个问题的严重性。\r\n\r\n具体可见：https:",
-     "time": 1797208493,
-     "id": "1264395"
+     "desc": "本人工作交付质量没问题，老板找我协商，讨论赔偿方案的事情。\r\n但我在想着能不能继续留下来，如果赖着不走会咋样？\r\n如果走了又能拿多少？",
+     "time": 1797304587,
+     "id": "1264779"
     },
     {
-     "title": "首选密码管理器？2026",
-     "url": "https://www.v2ex.com/t/1264348",
+     "title": "老铁们，早上骑自行车被开门杀了",
+     "url": "https://www.v2ex.com/t/1264741",
      "score": 0,
-     "comments": 76,
-     "author": "Hyvi",
+     "comments": 64,
+     "author": "jonty",
      "tags": [
-      "问与答"
+      "杭州"
      ],
-     "desc": "1.Bitwarden\r\n2.1Password\r\n3.Google 密码管理工具\r\n4.Apple Password",
-     "time": 1797167272,
-     "id": "1264348"
+     "desc": "大概是我骑自行车，前面网约车的乘客在右后门开门，然后打到了我的后轮。给我打飞出去了。\r\n没撞到脑袋，不过右侧屁股有点痛，刚刚看了眼破了一点皮。裤子没啥事，衣服给我磨损了。\r\n没报交警，加了网约车司机和乘客的微信，那路段应该很多监控。\r\n现在怎么处理合适点呢？",
+     "time": 1797299572,
+     "id": "1264741"
     },
     {
-     "title": "给老年人买手机，有推荐的吗？预算是 2500，品牌没限制（苹果不用推荐）Android 就可以",
-     "url": "https://www.v2ex.com/t/1264398",
+     "title": "感觉人生没什么新鲜的事物",
+     "url": "https://www.v2ex.com/t/1264795",
      "score": 0,
-     "comments": 75,
-     "author": "glzcc520",
+     "comments": 59,
+     "author": "szu",
      "tags": [
-      "问与答"
+      "生活"
      ],
-     "desc": "",
-     "time": 1797209527,
-     "id": "1264398"
-    },
-    {
-     "title": "[送码][macOS] iShot 又要续订阅了，自己做了个截图录屏工具 PokoShot：一个 App 替代 iShot + Snipaste + Screen Studio",
-     "url": "https://www.v2ex.com/t/1264572",
-     "score": 0,
-     "comments": 63,
-     "author": "ronparker",
-     "tags": [
-      "分享创造"
-     ],
-     "desc": "今天发布我的第一个 App：**PokoShot**，一款 Mac 上的截图 + 录屏工具。\r\n\r\nhttps://pokoshot.app/\r\n\r\n都说 AI 开发者一上来最爱做的就是待办、截图和记账，我也没能免俗😅，虽然截图 App 早就泛滥了，但为什么还是想做呢。我觉得现在有了 SOTA 模型去做这些确实简单多了",
-     "time": 1797232572,
-     "id": "1264572"
-    },
-    {
-     "title": "震惊！元旦要去北海道了",
-     "url": "https://www.v2ex.com/t/1264431",
-     "score": 0,
-     "comments": 57,
-     "author": "cheny233",
-     "tags": [
-      "旅行"
-     ],
-     "desc": "嘿嘿，请教下各位彦祖、亦菲。\r\n\r\n元旦打算去北海道玩，主要在札幌和周边活动。\r\n\r\n想问问大家有什么值得买的、必吃的或者值得体验的推荐嘛🎉",
-     "time": 1797214742,
-     "id": "1264431"
+     "desc": "不知道是年纪大了还是什么\r\n感觉获取知识的渠道变少了\r\n每天三点一线 家 健身房 公司 \r\n除了旅游看看不同地方的风景 平常感觉见不到什么有意思的人或者事物 \r\n\r\n也就跑去面试调戏 HR 比较有意思 能见到不同的人 高低认知的人 好坏的人 \r\nytb 也没啥看的内容 人生建议这类感觉都听过了 没什么新鲜的内容\r\n看书",
+     "time": 1797306562,
+     "id": "1264795"
     }
    ]
   },
@@ -624,42 +613,10 @@
   "devto": {
    "items": [
     {
-     "title": "Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of Developers First)",
-     "url": "https://dev.to/maame-codes/be-honest-how-much-of-your-code-did-ai-write-in-2026-i-asked-a-room-full-of-developers-first-58n1",
-     "score": 189,
-     "comments": 285,
-     "author": "Maame Afua A. P. Fordjour ",
-     "tags": [
-      "discuss",
-      "ai",
-      "career",
-      "watercooler"
-     ],
-     "desc": "Last week I went to a tech meetup in London. You know the type. Free pizza, lanyards, a talk you half...",
-     "time": 1796711093,
-     "id": "5211477"
-    },
-    {
-     "title": "You don't have to want to be a developer to build something anymore 🛠️",
-     "url": "https://dev.to/codenewbie/you-dont-have-to-want-to-be-a-developer-to-build-something-anymore-10ac",
-     "score": 52,
-     "comments": 16,
-     "author": "Lauren Lee👩🏼‍💻",
-     "tags": [
-      "vibecoding",
-      "ai",
-      "discuss",
-      "beginners"
-     ],
-     "desc": "Hi friends!   A few weeks ago, I shared that the podcast I learned to code with is back. That I used...",
-     "time": 1796905262,
-     "id": "5206200"
-    },
-    {
      "title": "TypeScript Is Not Your Friend: The Illusion of Safety",
      "url": "https://dev.to/sylwia-lask/typescript-is-not-your-friend-the-illusion-of-safety-5d58",
-     "score": 149,
-     "comments": 89,
+     "score": 181,
+     "comments": 108,
      "author": "Sylwia Laskowska",
      "tags": [
       "typescript",
@@ -672,25 +629,41 @@
      "id": "5234801"
     },
     {
-     "title": "DEVengers Pushing to the Theoretical Limits with Exclusive Early Access Organization Features on DEV!",
-     "url": "https://dev.to/devengers/devengers-pushing-to-the-theoretical-limits-with-exclusive-early-access-organization-features-on-m55",
-     "score": 151,
-     "comments": 45,
-     "author": "FrancisTRᴅᴇᴠ",
+     "title": "You're a real Technical Writer only if...",
+     "url": "https://dev.to/klaudiagrz/youre-a-real-technical-writer-only-if-3m5k",
+     "score": 115,
+     "comments": 43,
+     "author": "Klaudia Grzondziel",
      "tags": [
+      "technicalwriting",
       "discuss",
-      "community",
-      "css",
-      "showdev"
+      "watercooler",
+      "jokes"
      ],
-     "desc": "Hello everyone!  Some of you may already seen the message of the status of our...",
-     "time": 1796656245,
-     "id": "5199733"
+     "desc": "Recently I've been writing about quite serious topics, and I felt like writing something lighter for...",
+     "time": 1796899691,
+     "id": "3851611"
+    },
+    {
+     "title": "You don't have to want to be a developer to build something anymore 🛠️",
+     "url": "https://dev.to/codenewbie/you-dont-have-to-want-to-be-a-developer-to-build-something-anymore-10ac",
+     "score": 63,
+     "comments": 35,
+     "author": "Lauren Lee👩🏼‍💻",
+     "tags": [
+      "vibecoding",
+      "ai",
+      "discuss",
+      "beginners"
+     ],
+     "desc": "Hi friends!   A few weeks ago, I shared that the podcast I learned to code with is back. That I used...",
+     "time": 1796905262,
+     "id": "5206200"
     },
     {
      "title": "Every Experiment Led Me Here",
      "url": "https://dev.to/devengers/every-experiment-led-me-here-54mg",
-     "score": 96,
+     "score": 98,
      "comments": 37,
      "author": "Julien Avezou",
      "tags": [
@@ -704,26 +677,10 @@
      "id": "5202112"
     },
     {
-     "title": "You're a real Technical Writer only if...",
-     "url": "https://dev.to/klaudiagrz/youre-a-real-technical-writer-only-if-3m5k",
-     "score": 92,
-     "comments": 41,
-     "author": "Klaudia Grzondziel",
-     "tags": [
-      "technicalwriting",
-      "discuss",
-      "watercooler",
-      "jokes"
-     ],
-     "desc": "Recently I've been writing about quite serious topics, and I felt like writing something lighter for...",
-     "time": 1796899691,
-     "id": "3851611"
-    },
-    {
      "title": "More Tests, Less Confidence: Unit Testing in the AI Age",
      "url": "https://dev.to/gramli/more-tests-less-confidence-unit-testing-in-the-ai-age-40gp",
-     "score": 126,
-     "comments": 138,
+     "score": 149,
+     "comments": 152,
      "author": "Daniel Balcarek",
      "tags": [
       "ai",
@@ -736,10 +693,26 @@
      "id": "5207716"
     },
     {
+     "title": "I Just Wanted a Browser Translator That Felt Right ☕",
+     "url": "https://dev.to/thethirdcup/i-just-wanted-a-browser-translator-that-felt-right-4dki",
+     "score": 93,
+     "comments": 58,
+     "author": "xulingfeng",
+     "tags": [
+      "discuss",
+      "ai",
+      "programming",
+      "testing"
+     ],
+     "desc": "An AI did most of the coding. I brought the ideas, tried each version, and kept asking for one more...",
+     "time": 1797247191,
+     "id": "5261657"
+    },
+    {
      "title": "The 36 Stratagems: Beyond the Final Page",
      "url": "https://dev.to/thethirdcup/the-36-stratagems-beyond-the-final-page-1cg0",
-     "score": 116,
-     "comments": 52,
+     "score": 118,
+     "comments": 54,
      "author": "xulingfeng",
      "tags": [
       "discuss",
@@ -754,8 +727,8 @@
     {
      "title": "Congrats to the Presage SmartSpectra SDK Challenge Winners!",
      "url": "https://dev.to/devteam/congrats-to-the-presage-smartspectra-sdk-challenge-winners-563b",
-     "score": 59,
-     "comments": 13,
+     "score": 61,
+     "comments": 14,
      "author": "Jem",
      "tags": [
       "presagechallenge",
@@ -767,26 +740,42 @@
      "id": "5233223"
     },
     {
-     "title": "The latent heat of developer tools",
-     "url": "https://blog.mlh.com/the-latent-heat-of-developer-tools-529b",
-     "score": 33,
-     "comments": 7,
-     "author": "Matthew Revell",
+     "title": "The DEV Gift Exchange",
+     "url": "https://dev.to/javz/the-dev-gift-exchange-2ob8",
+     "score": 65,
+     "comments": 26,
+     "author": "Julien Avezou",
      "tags": [
-      "devtools",
-      "devrel",
-      "productivity",
-      "programming"
+      "community",
+      "showdev",
+      "discuss",
+      "devto"
      ],
-     "desc": "Switching out parts in your developer stack can be expensive. Sure, agentic coding makes it faster...",
-     "time": 1796652685,
-     "id": "5206351"
+     "desc": "At the office we are doing Secret Santa this year with my colleagues!  Secret Santa is a holiday...",
+     "time": 1797252707,
+     "id": "5244576"
+    },
+    {
+     "title": "Nobody Talks About the Boring Parts of Being a Developer",
+     "url": "https://dev.to/thethirdcup/nobody-talks-about-the-boring-parts-of-being-a-developer-fk3",
+     "score": 69,
+     "comments": 38,
+     "author": "Hadil Ben Abdallah",
+     "tags": [
+      "programming",
+      "discuss",
+      "webdev",
+      "rust"
+     ],
+     "desc": "We talk a lot about the exciting parts of software development. Building applications, solving...",
+     "time": 1797325883,
+     "id": "5243454"
     },
     {
      "title": "OSS Potluck Party Winner Is... 🏆🐈",
      "url": "https://dev.to/necoz/oss-potluck-party-winner-is-2i91",
-     "score": 86,
-     "comments": 21,
+     "score": 98,
+     "comments": 34,
      "author": "nyaomaru",
      "tags": [
       "necoz",
@@ -799,26 +788,10 @@
      "id": "5246315"
     },
     {
-     "title": "Cozy Bytes 🍺 | Rust::How Long Can I Borrow Your Cat? 🐈🦀",
-     "url": "https://dev.to/necoz/cozy-bytes-rusthow-long-can-i-borrow-your-cat-405i",
-     "score": 114,
-     "comments": 51,
-     "author": "nyaomaru",
-     "tags": [
-      "rust",
-      "learning",
-      "beginners",
-      "programming"
-     ],
-     "desc": "Hoi hoi! 😸  Let's learn another tiny bit of Rust! 🍻  Last time, we learned who owns the cat and how...",
-     "time": 1796829866,
-     "id": "5216285"
-    },
-    {
      "title": "🐾 DEV Pet Corner #10: Show Us Your Pets!",
      "url": "https://dev.to/hemapriya_kanagala/dev-pet-corner-10-show-us-your-pets-2l1g",
-     "score": 82,
-     "comments": 18,
+     "score": 89,
+     "comments": 22,
      "author": "Hemapriya Kanagala",
      "tags": [
       "discuss",
@@ -831,10 +804,40 @@
      "id": "5255277"
     },
     {
+     "title": "music monday",
+     "url": "https://dev.to/necoz/music-monday-3ifp",
+     "score": 63,
+     "comments": 35,
+     "author": "Sᴛᴀʀ⭐",
+     "tags": [
+      "music",
+      "neocz"
+     ],
+     "desc": "Let's make our mondays a little more magical with music! 🎶 Sometimes a song can brighten our day,...",
+     "time": 1797257190,
+     "id": "5262922"
+    },
+    {
+     "title": "Cozy Bytes 🍺 | Rust::How Long Can I Borrow Your Cat? 🐈🦀",
+     "url": "https://dev.to/necoz/cozy-bytes-rusthow-long-can-i-borrow-your-cat-405i",
+     "score": 117,
+     "comments": 55,
+     "author": "nyaomaru",
+     "tags": [
+      "rust",
+      "learning",
+      "beginners",
+      "programming"
+     ],
+     "desc": "Hoi hoi! 😸  Let's learn another tiny bit of Rust! 🍻  Last time, we learned who owns the cat and how...",
+     "time": 1796829866,
+     "id": "5216285"
+    },
+    {
      "title": "My two DEV badges won’t stop fighting 🥺 Which one is YOUR favourite?",
      "url": "https://dev.to/akhourianmolkumar/my-two-dev-badges-wont-stop-fighting-which-one-is-your-favourite-1g3k",
-     "score": 65,
-     "comments": 85,
+     "score": 73,
+     "comments": 86,
      "author": "Akhouri Anmol Kumar",
      "tags": [
       "discuss",
@@ -845,229 +848,210 @@
      "desc": "Hiii DEV fam!! 👋✨  I have a very serious problem.  My two favourite badges are fighting. 😤  🎨 CSS...",
      "time": 1797071676,
      "id": "5240328"
-    },
-    {
-     "title": "The Third Cup: Our Stories, So Far",
-     "url": "https://dev.to/thethirdcup/the-third-cup-our-stories-so-far-4nfi",
-     "score": 96,
-     "comments": 55,
-     "author": "xulingfeng",
-     "tags": [
-      "discuss",
-      "career",
-      "programming",
-      "writing"
-     ],
-     "desc": "A little look back at the people who stopped by, the stories they shared, and the seats still...",
-     "time": 1796785289,
-     "id": "5218446"
     }
    ]
   },
   "lobsters": {
    "items": [
     {
-     "title": "A Language For Nobody",
-     "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
-     "score": 11,
-     "comments": 2,
-     "author": "arcatan",
-     "tags": [
-      "ai"
-     ],
-     "desc": "",
-     "time": 1797207664,
-     "id": "byrvks"
-    },
-    {
-     "title": "And now we are Rust",
-     "url": "https://www.patreon.com/bcachefs/posts/and-now-we-are-178028089",
-     "score": 65,
-     "comments": 14,
-     "author": "diktomat",
-     "tags": [
-      "release",
-      "rust"
-     ],
-     "desc": "",
-     "time": 1797129420,
-     "id": "fo3c2p"
-    },
-    {
-     "title": "goboscript is a text-based programming language that compiles to Scratch",
-     "url": "https://aspiz.uk/goboscript/docs/getting-started/basic-examples.html",
-     "score": 5,
-     "comments": 1,
-     "author": "aspizu",
-     "tags": [
-      "compilers"
-     ],
-     "desc": "",
-     "time": 1797207814,
-     "id": "ylj6dt"
-    },
-    {
-     "title": "Stop the STOP CSAM Act",
-     "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
-     "score": 77,
-     "comments": 13,
-     "author": "hijinks",
-     "tags": [
-      "law",
-      "privacy"
-     ],
-     "desc": "",
-     "time": 1797117619,
-     "id": "uw6jqr"
-    },
-    {
-     "title": "Multiple Return Values, Without Boxing",
-     "url": "https://jnkr.tech/blog/unboxed-multiple-returns",
-     "score": 17,
-     "comments": 5,
-     "author": "josephjnk",
-     "tags": [
-      "javascript",
-      "performance"
-     ],
-     "desc": "",
-     "time": 1797148304,
-     "id": "gt11rp"
-    },
-    {
-     "title": "Rust needs to decentralize",
-     "url": "https://jyn.dev/rust-needs-to-decentralize/",
-     "score": 28,
-     "comments": 10,
-     "author": "wrs",
-     "tags": [
-      "culture",
-      "rust"
-     ],
-     "desc": "",
-     "time": 1797165675,
-     "id": "y0zb5t"
-    },
-    {
-     "title": "JXL Art Gallery – JPEG XL",
-     "url": "https://jpegxl.info/art/",
-     "score": 88,
-     "comments": 5,
-     "author": "jrwren",
-     "tags": [
-      "art"
-     ],
-     "desc": "",
-     "time": 1797088138,
-     "id": "sc7ltz"
-    },
-    {
-     "title": "horb of the mivvel",
-     "url": "https://dn42.burble.com/additional/horb/",
-     "score": 1,
-     "comments": 0,
-     "author": "henkjan",
-     "tags": [
-      "ai"
-     ],
-     "desc": "",
-     "time": 1797220126,
-     "id": "bbxemn"
-    },
-    {
-     "title": "Analyzing the Buildkite incident on Nov 11, 2026",
-     "url": "https://surfingcomplexity.blog/2026/12/13/buildkite-incident-nov-11-2026/",
-     "score": 1,
-     "comments": 0,
-     "author": "typesanitizer",
-     "tags": [
-      "databases",
-      "practices"
-     ],
-     "desc": "",
-     "time": 1797215007,
-     "id": "b8yhoi"
-    },
-    {
-     "title": "Poor man’s dynamic derivations",
-     "url": "https://fzakaria.com/2026/12/12/poor-mans-dynamic-derivations",
-     "score": 1,
-     "comments": 1,
-     "author": "vbernat",
-     "tags": [
-      "nix"
-     ],
-     "desc": "",
-     "time": 1797212224,
-     "id": "6enx6f"
-    },
-    {
-     "title": "Is xsync.Map Still Worth It After Go's sync.Map Rewrite?",
-     "url": "https://puzpuzpuz.dev/is-xsync-map-still-worth-it-after-go-s-sync-map-rewrite",
-     "score": 5,
-     "comments": 0,
-     "author": "carlana",
+     "title": "Go Contributions in the LLM Era",
+     "url": "https://go.dev/blog/llm-era",
+     "score": 72,
+     "comments": 20,
+     "author": "op",
      "tags": [
       "go"
      ],
      "desc": "",
-     "time": 1797171571,
-     "id": "cqd9nn"
+     "time": 1797281809,
+     "id": "3dxee8"
     },
     {
-     "title": "Starting WireGuard Interfaces Automatically with Launchd on macOS",
-     "url": "https://blog.scottlowe.org/2021/08/04/starting-wireguard-interfaces-automatically-launchd-macos/",
-     "score": 3,
-     "comments": 0,
-     "author": "arcathrax",
+     "title": "The Apparent End Of The Road For Oracle VirtualBox",
+     "url": "https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End",
+     "score": 62,
+     "comments": 22,
+     "author": "muirrum",
      "tags": [
-      "mac"
+      "virtualization"
      ],
      "desc": "",
-     "time": 1797182725,
-     "id": "33opn4"
+     "time": 1797286432,
+     "id": "wmzyo6"
     },
     {
-     "title": "We can do better than realloc",
-     "url": "https://belkadan.com/blog/2026/12/realloc/",
-     "score": 38,
-     "comments": 11,
-     "author": "carlana",
+     "title": "MNT Research: AI Policy",
+     "url": "https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html",
+     "score": 19,
+     "comments": 1,
+     "author": "dgv",
+     "tags": [
+      "ai",
+      "practices"
+     ],
+     "desc": "",
+     "time": 1797319308,
+     "id": "jtfdpl"
+    },
+    {
+     "title": "No home",
+     "url": "https://ethanmarcotte.com/wrote/no-home/",
+     "score": 122,
+     "comments": 29,
+     "author": "FedericoSchonborn",
+     "tags": [
+      "privacy"
+     ],
+     "desc": "",
+     "time": 1797233094,
+     "id": "ov9kqg"
+    },
+    {
+     "title": "I Already Had OpenSSH",
+     "url": "https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/",
+     "score": 16,
+     "comments": 1,
+     "author": "diktomat",
+     "tags": [
+      "devops"
+     ],
+     "desc": "",
+     "time": 1797304980,
+     "id": "ag8brs"
+    },
+    {
+     "title": "Haiku Activity & Contract Report, November 2026",
+     "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026/",
+     "score": 1,
+     "comments": 2,
+     "author": "FedericoSchonborn",
+     "tags": [
+      "osdev"
+     ],
+     "desc": "",
+     "time": 1797271193,
+     "id": "5ma13f"
+    },
+    {
+     "title": "Let's Code Like It's 1995",
+     "url": "https://www.htmhell.dev/adventcalendar/2026/11/",
+     "score": 81,
+     "comments": 28,
+     "author": "FedericoSchonborn",
+     "tags": [
+      "web"
+     ],
+     "desc": "",
+     "time": 1797232501,
+     "id": "emrmni"
+    },
+    {
+     "title": "RFD 801 Technical Review at Oxide",
+     "url": "https://rfd.shared.oxide.computer/rfd/0801",
+     "score": 41,
+     "comments": 1,
+     "author": "typesanitizer",
+     "tags": [
+      "practices"
+     ],
+     "desc": "",
+     "time": 1797257892,
+     "id": "eyhqyo"
+    },
+    {
+     "title": "apfmt: A Pretty Expressive Rust formatter",
+     "url": "https://spirali.github.io/blog/apfmt/",
+     "score": 1,
+     "comments": 2,
+     "author": "epidemian",
      "tags": [
       "rust"
      ],
      "desc": "",
-     "time": 1797081539,
-     "id": "6cvngk"
+     "time": 1797281399,
+     "id": "cj2gt3"
     },
     {
-     "title": "PainterEngine",
-     "url": "https://www.painterengine.com/",
-     "score": 5,
-     "comments": 1,
-     "author": "two",
-     "tags": [
-      "c",
-      "design",
-      "graphics"
-     ],
-     "desc": "<p><a href=\"https://github.com/matrixcascade/PainterEngine/blob/master/documents/PainterEngine%20the%20book.en.md\" rel=\"ugc\">https://github.com/matrixcascade/PainterEngine/blob/master/documents/PainterEngine%20the%20book.en.md</a> : english tutorial</p>\n",
-     "time": 1797147975,
-     "id": "cl4baz"
-    },
-    {
-     "title": "EmacsConf 2026",
-     "url": "https://www.emacsconf.org/2026/",
-     "score": 57,
+     "title": "I Spent the Weekend Cloning IRC to the Gemini Protocol",
+     "url": "https://wgx.gemlogger.com/spent-weekend-cloning-irc-to-gemini-protocol",
+     "score": 14,
      "comments": 0,
-     "author": "Shorden",
+     "author": "wgx",
      "tags": [
-      "emacs",
-      "event"
+      "retrocomputing"
      ],
      "desc": "",
-     "time": 1797078958,
-     "id": "ocmtxq"
+     "time": 1797280171,
+     "id": "o0mw1w"
+    },
+    {
+     "title": "FreeBSD 15.2",
+     "url": "https://www.freebsd.org/releases/15.2R/relnotes/",
+     "score": 6,
+     "comments": 0,
+     "author": "dgv",
+     "tags": [
+      "freebsd",
+      "release"
+     ],
+     "desc": "",
+     "time": 1797320496,
+     "id": "1djqez"
+    },
+    {
+     "title": "Better Software Conference 2026",
+     "url": "https://bettersoftwareconference.com",
+     "score": 3,
+     "comments": 3,
+     "author": "makishimu",
+     "tags": [
+      "event",
+      "programming"
+     ],
+     "desc": "",
+     "time": 1797323337,
+     "id": "0cbxbg"
+    },
+    {
+     "title": "Has TV firmware been optimised to illegitimately pass reviewer tests?",
+     "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+     "score": 7,
+     "comments": 2,
+     "author": "juliethefoxcoon",
+     "tags": [
+      "reversing",
+      "video"
+     ],
+     "desc": "",
+     "time": 1797305694,
+     "id": "wagqkp"
+    },
+    {
+     "title": "Cube-root attacks",
+     "url": "https://projectbullrun.org/statements/20261214-cuberoot.html",
+     "score": 1,
+     "comments": 10,
+     "author": "rw-rw-rw-",
+     "tags": [
+      "cryptography"
+     ],
+     "desc": "",
+     "time": 1797243177,
+     "id": "ur8sep"
+    },
+    {
+     "title": "Canvas: A New Foundation for Graphics in Emacs (EmacsConf 2026)",
+     "url": "https://emacsconf.org/2026/talks/canvas/",
+     "score": 25,
+     "comments": 5,
+     "author": "untrusem",
+     "tags": [
+      "emacs",
+      "graphics"
+     ],
+     "desc": "",
+     "time": 1797256309,
+     "id": "fbk8hn"
     }
    ]
   }
@@ -1076,50 +1060,50 @@
   {
    "id": "bitcoin",
    "name": "BTC 比特币",
-   "cny": 313405,
-   "change": -2.680910011601456
+   "cny": 302360,
+   "change": -3.726628678583012
   },
   {
    "id": "ethereum",
    "name": "ETH 以太坊",
-   "cny": 9783.29,
-   "change": -1.4965420889574885
+   "cny": 9284.17,
+   "change": -4.783310314100133
   },
   {
    "id": "binancecoin",
    "name": "BNB 币安币",
-   "cny": 2971.55,
-   "change": -1.8051688288117662
+   "cny": 2894.13,
+   "change": -3.2084153287941506
   },
   {
    "id": "solana",
    "name": "SOL",
-   "cny": 383.25,
-   "change": -1.0394127870276368
+   "cny": 371.39,
+   "change": -3.664080435885153
   },
   {
    "id": "ripple",
    "name": "XRP 瑞波",
-   "cny": 5.19,
-   "change": -1.3323788270607433
+   "cny": 4.99,
+   "change": -3.5108886108743036
   },
   {
    "id": "dogecoin",
    "name": "DOGE",
-   "cny": 0.317211,
-   "change": -2.430094880318458
+   "cny": 0.300101,
+   "change": -5.323636722682127
   },
   {
    "id": "cardano",
    "name": "ADA 艾达",
-   "cny": 0.829355,
-   "change": -0.5977787367234305
+   "cny": 0.807589,
+   "change": -1.7890427790954184
   },
   {
    "id": "tron",
    "name": "TRX 波场",
-   "cny": 1.86,
-   "change": 0.8959041284002579
+   "cny": 1.87,
+   "change": -0.0069684153508790874
   }
  ]
 }
