@@ -1,0 +1,1102 @@
+{
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T09:58:12+08:00",
+ "sources": {
+  "hackernews": {
+   "items": [
+    {
+     "title": "Starship Caught",
+     "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+     "score": 1022,
+     "comments": 571,
+     "author": "iamronaldo",
+     "tags": [],
+     "desc": "",
+     "time": 1797968786,
+     "id": "51012156"
+    },
+    {
+     "title": "Tell HN: Upvote interesting stories on /newest",
+     "url": "https://news.ycombinator.com/item?id=51008888",
+     "score": 478,
+     "comments": 56,
+     "author": "surprisetalk",
+     "tags": [],
+     "desc": "",
+     "time": 1797956161,
+     "id": "51008888"
+    },
+    {
+     "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+     "url": "https://mistral.ai/news/mistral-discovery/",
+     "score": 1302,
+     "comments": 261,
+     "author": "notfried",
+     "tags": [],
+     "desc": "",
+     "time": 1797955089,
+     "id": "51008586"
+    },
+    {
+     "title": "OpenRouter Introduces \"Verified ZDR\"",
+     "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+     "score": 339,
+     "comments": 156,
+     "author": "Seattle3503",
+     "tags": [],
+     "desc": "",
+     "time": 1797971611,
+     "id": "51012951"
+    },
+    {
+     "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+     "url": "https://news.ycombinator.com/item?id=51016411",
+     "score": 106,
+     "comments": 8,
+     "author": "brushfoot",
+     "tags": [],
+     "desc": "",
+     "time": 1797985683,
+     "id": "51016411"
+    },
+    {
+     "title": "A woman who mapped the moon",
+     "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
+     "score": 47,
+     "comments": 2,
+     "author": "unpredict",
+     "tags": [],
+     "desc": "",
+     "time": 1797984486,
+     "id": "51016173"
+    },
+    {
+     "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+     "url": "https://mistral.ai/pricing/",
+     "score": 148,
+     "comments": 38,
+     "author": "perks_12",
+     "tags": [],
+     "desc": "",
+     "time": 1797976953,
+     "id": "51014479"
+    },
+    {
+     "title": "New York governor vetoes threat to the open web",
+     "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+     "score": 296,
+     "comments": 72,
+     "author": "hn_acker",
+     "tags": [],
+     "desc": "",
+     "time": 1797891096,
+     "id": "50998293"
+    },
+    {
+     "title": "Google got Gemini back to the frontier",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+     "score": 251,
+     "comments": 98,
+     "author": "xnx",
+     "tags": [],
+     "desc": "",
+     "time": 1797968855,
+     "id": "51012173"
+    },
+    {
+     "title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
+     "url": "https://tellviolet.com/",
+     "score": 75,
+     "comments": 32,
+     "author": "ENadyr",
+     "tags": [],
+     "desc": "",
+     "time": 1797979704,
+     "id": "51015197"
+    },
+    {
+     "title": "The Blood programming language",
+     "url": "https://github.com/anomalyco/blood",
+     "score": 323,
+     "comments": 166,
+     "author": "closetheloopdev",
+     "tags": [],
+     "desc": "",
+     "time": 1797971855,
+     "id": "51013015"
+    },
+    {
+     "title": "I love you, William Morris",
+     "url": "https://www.deadlanguagesociety.com/p/i-love-you-william-morris",
+     "score": 25,
+     "comments": 2,
+     "author": "flimp",
+     "tags": [],
+     "desc": "",
+     "time": 1797984412,
+     "id": "51016158"
+    },
+    {
+     "title": "Linux on Apple Silicon M1-M6",
+     "url": "https://aurorasilicon.org/",
+     "score": 758,
+     "comments": 635,
+     "author": "jgoyvaerts",
+     "tags": [],
+     "desc": "",
+     "time": 1797946706,
+     "id": "51006486"
+    },
+    {
+     "title": "An update on OpenAI's approach to safety cases",
+     "url": "https://openai.com/index/openai-safety-cases-update/",
+     "score": 49,
+     "comments": 11,
+     "author": "Philpax",
+     "tags": [],
+     "desc": "",
+     "time": 1797979246,
+     "id": "51015090"
+    },
+    {
+     "title": "Ask HN: Best book you read in 2026?",
+     "url": "https://news.ycombinator.com/item?id=51008021",
+     "score": 219,
+     "comments": 342,
+     "author": "Insanity",
+     "tags": [],
+     "desc": "",
+     "time": 1797953093,
+     "id": "51008021"
+    },
+    {
+     "title": "Endometriosis: A cancer-like phenomenon",
+     "url": "https://www.intechopen.com/chapters/1241764",
+     "score": 492,
+     "comments": 164,
+     "author": "Topfi",
+     "tags": [],
+     "desc": "",
+     "time": 1797948505,
+     "id": "51006911"
+    },
+    {
+     "title": "Anthropic's Crypto-Notes",
+     "url": "https://github.com/anthropics/crypto-notes",
+     "score": 159,
+     "comments": 63,
+     "author": "madars",
+     "tags": [],
+     "desc": "",
+     "time": 1797969389,
+     "id": "51012335"
+    },
+    {
+     "title": "Forgejo source repository compromised by disgruntled contributor",
+     "url": "https://social.anoxinon.de/@Codeberg/117831508891479730",
+     "score": 39,
+     "comments": 4,
+     "author": "erulabs",
+     "tags": [],
+     "desc": "",
+     "time": 1797978968,
+     "id": "51015022"
+    },
+    {
+     "title": "What made Bell Labs special? (2012) [pdf]",
+     "url": "https://sites.stat.columbia.edu/gelman/research/published/bell.pdf",
+     "score": 20,
+     "comments": 11,
+     "author": "peter_d_sherman",
+     "tags": [],
+     "desc": "",
+     "time": 1797984992,
+     "id": "51016262"
+    },
+    {
+     "title": "BOOX Picco",
+     "url": "https://shop.boox.com/products/picco",
+     "score": 64,
+     "comments": 48,
+     "author": "tosh",
+     "tags": [],
+     "desc": "",
+     "time": 1797975424,
+     "id": "51014069"
+    }
+   ]
+  },
+  "github": {
+   "items": [
+    {
+     "title": "anthropics/rattle",
+     "url": "https://github.com/anthropics/rattle",
+     "score": 31562,
+     "comments": 670,
+     "author": "anthropics",
+     "tags": [
+      "Rust"
+     ],
+     "desc": "",
+     "time": 1797520254,
+     "id": "1500835946"
+    },
+    {
+     "title": "the-shop/mitnc",
+     "url": "https://github.com/the-shop/mitnc",
+     "score": 22092,
+     "comments": 179,
+     "author": "the-shop",
+     "tags": [],
+     "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+     "time": 1797686689,
+     "id": "1503277210"
+    },
+    {
+     "title": "jonathanmuller/NoModem",
+     "url": "https://github.com/jonathanmuller/NoModem",
+     "score": 10615,
+     "comments": 9,
+     "author": "jonathanmuller",
+     "tags": [
+      "C"
+     ],
+     "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+     "time": 1797497506,
+     "id": "1500399727"
+    },
+    {
+     "title": "Bndrwe/bob",
+     "url": "https://github.com/Bndrwe/bob",
+     "score": 3067,
+     "comments": 46,
+     "author": "Bndrwe",
+     "tags": [
+      "Python"
+     ],
+     "desc": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
+     "time": 1797627408,
+     "id": "1502548912"
+    },
+    {
+     "title": "21ar/open-ui",
+     "url": "https://github.com/21ar/open-ui",
+     "score": 2744,
+     "comments": 2,
+     "author": "21ar",
+     "tags": [
+      "Swift"
+     ],
+     "desc": "",
+     "time": 1797833706,
+     "id": "1505220364"
+    },
+    {
+     "title": "julianpatrick73/Anime-AI-Image-Video-Generator",
+     "url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator",
+     "score": 2235,
+     "comments": 0,
+     "author": "julianpatrick73",
+     "tags": [
+      "Python"
+     ],
+     "desc": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss",
+     "time": 1797533484,
+     "id": "1501091344"
+    },
+    {
+     "title": "khanhduytran0/3uFPSync",
+     "url": "https://github.com/khanhduytran0/3uFPSync",
+     "score": 2041,
+     "comments": 1,
+     "author": "khanhduytran0",
+     "tags": [
+      "Python"
+     ],
+     "desc": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+     "time": 1797674838,
+     "id": "1503106147"
+    },
+    {
+     "title": "Sudhendra/pretrain-index",
+     "url": "https://github.com/Sudhendra/pretrain-index",
+     "score": 1734,
+     "comments": 2,
+     "author": "Sudhendra",
+     "tags": [
+      "TypeScript"
+     ],
+     "desc": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+     "time": 1797714854,
+     "id": "1503702522"
+    },
+    {
+     "title": "51bodila/101-percent-of-astra-6.3",
+     "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
+     "score": 1539,
+     "comments": 0,
+     "author": "51bodila",
+     "tags": [
+      "PowerShell"
+     ],
+     "desc": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
+     "time": 1797529389,
+     "id": "1501017030"
+    },
+    {
+     "title": "stefaniaeth2/uncensored-ai-photo-video-generator",
+     "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator",
+     "score": 1447,
+     "comments": 0,
+     "author": "stefaniaeth2",
+     "tags": [],
+     "desc": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com",
+     "time": 1797610320,
+     "id": "1502267087"
+    },
+    {
+     "title": "RitOnchain/opentick",
+     "url": "https://github.com/RitOnchain/opentick",
+     "score": 1358,
+     "comments": 6,
+     "author": "RitOnchain",
+     "tags": [
+      "HTML"
+     ],
+     "desc": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
+     "time": 1797704580,
+     "id": "1503565304"
+    },
+    {
+     "title": "web-casa/divemakeup",
+     "url": "https://github.com/web-casa/divemakeup",
+     "score": 1345,
+     "comments": 3,
+     "author": "web-casa",
+     "tags": [
+      "Go"
+     ],
+     "desc": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
+     "time": 1797481671,
+     "id": "1500150563"
+    },
+    {
+     "title": "erlansandi76/AI-Futa-Manhwa-Generator",
+     "url": "https://github.com/erlansandi76/AI-Futa-Manhwa-Generator",
+     "score": 1302,
+     "comments": 0,
+     "author": "erlansandi76",
+     "tags": [
+      "Python"
+     ],
+     "desc": "Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos. 18+ only. Try it: https://dchai.in/g/github.com/tn",
+     "time": 1797531629,
+     "id": "1501058831"
+    },
+    {
+     "title": "arkanapatrick/AI-Waifu-Generator",
+     "url": "https://github.com/arkanapatrick/AI-Waifu-Generator",
+     "score": 1296,
+     "comments": 0,
+     "author": "arkanapatrick",
+     "tags": [
+      "Python"
+     ],
+     "desc": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss",
+     "time": 1797531279,
+     "id": "1501052455"
+    },
+    {
+     "title": "soci-art/3uFPSync-iOS",
+     "url": "https://github.com/soci-art/3uFPSync-iOS",
+     "score": 953,
+     "comments": 3,
+     "author": "soci-art",
+     "tags": [
+      "Swift"
+     ],
+     "desc": "移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。 Port of upstream 3uFPSync with aid native encrypted IPA + 3uTools c1f2 dual-channel install, on-device wireless pairing and built-in loopback.",
+     "time": 1797709313,
+     "id": "1503632356"
+    },
+    {
+     "title": "whstudio123/ChipCell",
+     "url": "https://github.com/whstudio123/ChipCell",
+     "score": 946,
+     "comments": 1,
+     "author": "whstudio123",
+     "tags": [
+      "C"
+     ],
+     "desc": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.",
+     "time": 1797847252,
+     "id": "1505450793"
+    },
+    {
+     "title": "LEXUGE/robotic",
+     "url": "https://github.com/LEXUGE/robotic",
+     "score": 861,
+     "comments": 6,
+     "author": "LEXUGE",
+     "tags": [],
+     "desc": "Block known Anthropic source networks",
+     "time": 1797765813,
+     "id": "1504282385"
+    },
+    {
+     "title": "qybaihe/skyphone",
+     "url": "https://github.com/qybaihe/skyphone",
+     "score": 799,
+     "comments": 7,
+     "author": "qybaihe",
+     "tags": [
+      "Rust"
+     ],
+     "desc": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
+     "time": 1797784708,
+     "id": "1504593201"
+    },
+    {
+     "title": "jd-opensource/AnyDive",
+     "url": "https://github.com/jd-opensource/AnyDive",
+     "score": 743,
+     "comments": 4,
+     "author": "jd-opensource",
+     "tags": [
+      "JavaScript"
+     ],
+     "desc": "A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time, interruptible voice control of computers, phones, and robots.",
+     "time": 1797486425,
+     "id": "1500215143"
+    },
+    {
+     "title": "shellus/phonelink",
+     "url": "https://github.com/shellus/phonelink",
+     "score": 705,
+     "comments": 1,
+     "author": "shellus",
+     "tags": [
+      "Java"
+     ],
+     "desc": "用闲置安卓机在浏览器里接打电话、收发短信、切换 BeeSIM。Self-hosted Android calls and SMS over WebRTC.",
+     "time": 1797638083,
+     "id": "1502681567"
+    }
+   ]
+  },
+  "v2ex": {
+   "items": [
+    {
+     "title": "告别 surge/clash 等，做了个 AI 时代的更好看好用的智能代理软件",
+     "url": "https://www.v2ex.com/t/1266522",
+     "score": 0,
+     "comments": 175,
+     "author": "cg33",
+     "tags": [
+      "分享创造"
+     ],
+     "desc": "开源的代理客户端我用过不少，内核一个比一个强，但说实话，很多界面和交互还停在上个世纪：出了问题只能翻日志猜，想让某个 App 换条线路得去手改配置，改完也不知道到底生效没有。\r\n\r\n所以做了 Linker。我对它的要求就几条：界面和交互要自然，从用户要做的事出发，而不是把配置项堆到页面上；出问题能一眼定位；想怎么走就点",
+     "time": 1797904610,
+     "id": "1266522"
+    },
+    {
+     "title": "看多了站里的感情帖，越来越觉得“去趟商 K 脱敏”真不是段子",
+     "url": "https://www.v2ex.com/t/1266572",
+     "score": 0,
+     "comments": 90,
+     "author": "phpdever",
+     "tags": [
+      "问与答"
+     ],
+     "desc": "倒不是鼓励谁去声色犬马，主要是程序员的圈子实在太干净了，从学校到工位，平时接触的异性样本少得可怜，很容易把一点稀缺的好脸色当成此生挚爱\r\n\r\n因此去一趟商 K，本质上是花点小钱，去上一节高度浓缩的社会补习班\r\n\r\n坐进包厢你就明白了，平时你在微信里反复删改标点、卑微半天都换不来的崇拜和耐心，在那儿全是明码标价的标配\r\n",
+     "time": 1797909456,
+     "id": "1266572"
+    },
+    {
+     "title": "健身第十三个月了",
+     "url": "https://www.v2ex.com/t/1266596",
+     "score": 0,
+     "comments": 82,
+     "author": "xujdan",
+     "tags": [
+      "生活"
+     ],
+     "desc": "去年 11 月中旬开始进健身房健身，到现在也快十三个月了，从一开始的 85kg 到现在的 75kg，虽然体重变化没有很大，但身材肉眼可见的有线条。也不知道该分享些啥，欢迎大伙提问关于健身的问题。",
+     "time": 1797912944,
+     "id": "1266596"
+    },
+    {
+     "title": "2026 年快结束了，大家今年买到最值的东西是什么？",
+     "url": "https://www.v2ex.com/t/1266615",
+     "score": 0,
+     "comments": 69,
+     "author": "nagori",
+     "tags": [
+      "生活"
+     ],
+     "desc": "又到了每年一度的抄作业时间，我先分享一下我自己的\r\n\r\n## 电子产品\r\n\r\n### 1. AirPods Pro 3\r\n\r\n没什么好说的，苹果生态下最好用的 TWS 耳机。不过跟 Pro 2 比起来，Pro 3 戴久了耳朵会明显疼。在小红书和 B 站搜了一下，感觉是通病。\r\n\r\n### 2. 京造 JZM5 鼠标\r\n",
+     "time": 1797917759,
+     "id": "1266615"
+    },
+    {
+     "title": "你们真的分得清 ai 的强弱吗?",
+     "url": "https://www.v2ex.com/t/1266813",
+     "score": 0,
+     "comments": 64,
+     "author": "BruceXu",
+     "tags": [
+      "程序员"
+     ],
+     "desc": "每天都有\"发现 xxxx 降智了\",\"xxxx 不如 xxx\"之类的对比言论.内容说得有理有据有模有样,一副看透底层,尽在掌握的样子.\r\n\r\n我想起一句话:\"以绝大多数人的努力程度还不到拼天赋的地步\".  \r\n对应现在这种场景就是:\"以绝大多数人干的活,还不到拼 ai 的地步\"\r\n\r\n我自己买的 cursor,主要用 ",
+     "time": 1797985888,
+     "id": "1266813"
+    },
+    {
+     "title": "黑五订购的 Google AI Pro 突然被退款了",
+     "url": "https://www.v2ex.com/t/1266707",
+     "score": 0,
+     "comments": 59,
+     "author": "280303",
+     "tags": [
+      "Google"
+     ],
+     "desc": "![图片.png](https://i.249595.xyz/2026/12/22/MFa0zHJN.png)",
+     "time": 1797930074,
+     "id": "1266707"
+    },
+    {
+     "title": "看看大家的 gpt 都是什么时候注册的",
+     "url": "https://www.v2ex.com/t/1266526",
+     "score": 0,
+     "comments": 56,
+     "author": "topqaz",
+     "tags": [
+      "分享发现"
+     ],
+     "desc": "![6ty37fNjn26Pd2284szE6PyjXtbjhb2j.webp](https://cdn.nodeimage.com/i/6ty37fNjn26Pd2284szE6PyjXtbjhb2j.webp)",
+     "time": 1797905025,
+     "id": "1266526"
+    },
+    {
+     "title": "请问各位：冬天骑车怎么解决戴眼镜起雾的问题",
+     "url": "https://www.v2ex.com/t/1266534",
+     "score": 0,
+     "comments": 56,
+     "author": "Mercury333",
+     "tags": [
+      "生活"
+     ],
+     "desc": "特别是晚上骑电动车，戴上口罩后眼镜立马起雾，都看不清路了，感觉很不安全，想问下有没有好的解决办法",
+     "time": 1797905822,
+     "id": "1266534"
+    },
+    {
+     "title": "$99 年付 google pro 居然被退款了",
+     "url": "https://www.v2ex.com/t/1266705",
+     "score": 0,
+     "comments": 53,
+     "author": "Yum097",
+     "tags": [
+      "Google"
+     ],
+     "desc": "",
+     "time": 1797929962,
+     "id": "1266705"
+    }
+   ]
+  },
+  "reddit": {
+   "items": []
+  },
+  "devto": {
+   "items": [
+    {
+     "title": "I'm going on parental leave",
+     "url": "https://dev.to/ben/im-going-on-parental-leave-41kg",
+     "score": 149,
+     "comments": 38,
+     "author": "Ben Halpern",
+     "tags": [
+      "devjournal",
+      "news",
+      "watercooler",
+      "sideprojects"
+     ],
+     "desc": "I'll be offline for a couple of months starting any day now. The rest of the team will be picking up...",
+     "time": 1797879901,
+     "id": "5331622"
+    },
+    {
+     "title": "Will MCP Apps Kill the Web? Let's Find Out (Live Demo🚀)",
+     "url": "https://dev.to/sylwia-lask/will-mcp-apps-kill-the-web-lets-find-out-live-demo-1dp2",
+     "score": 195,
+     "comments": 204,
+     "author": "Sylwia Laskowska",
+     "tags": [
+      "ai",
+      "mcp",
+      "agents",
+      "webdev"
+     ],
+     "desc": "Will nobody use browsers anymore, with pieces of websites popping up inside our conversations with...",
+     "time": 1797410227,
+     "id": "5276404"
+    },
+    {
+     "title": "What's Your Chinese Zodiac Animal? Join The Third Cup's New Year Postcard Event",
+     "url": "https://dev.to/thethirdcup/whats-your-chinese-zodiac-animal-join-the-third-cups-new-year-postcard-event-1o94",
+     "score": 132,
+     "comments": 103,
+     "author": "xulingfeng",
+     "tags": [
+      "community",
+      "discuss",
+      "showdev",
+      "culture"
+     ],
+     "desc": "Find your Chinese zodiac animal and make a bilingual Lunar New Year postcard at The Third Cup’s first...",
+     "time": 1797927016,
+     "id": "5335537"
+    },
+    {
+     "title": "What was your win this week?!",
+     "url": "https://dev.to/devteam/what-was-your-win-this-week-4nn1",
+     "score": 102,
+     "comments": 63,
+     "author": "Jess Lee",
+     "tags": [
+      "weeklyretro"
+     ],
+     "desc": "👋👋👋👋 Looking back on your week -- what was something you're proud of? All wins count -- big or small...",
+     "time": 1797602400,
+     "id": "5077195"
+    },
+    {
+     "title": "Dev Opportunity Radar #30: $100K AWS Amplify Competition, Shopify Dev Degree, and AAIF Ambassador Program",
+     "url": "https://dev.to/devengers/dev-opportunity-radar-30-100k-aws-amplify-competition-shopify-dev-degree-and-aaif-ambassador-59d7",
+     "score": 87,
+     "comments": 26,
+     "author": "Hemapriya Kanagala",
+     "tags": [
+      "discuss",
+      "community",
+      "opportunities",
+      "resources"
+     ],
+     "desc": "TL;DR  Welcome back to Dev Opportunity Radar 💙  This is a weekly series where I share opportunities,...",
+     "time": 1797618440,
+     "id": "5305907"
+    },
+    {
+     "title": "Vanishing Into a Meme Blog, Coming Out With a Career: My DEV Origin Story",
+     "url": "https://dev.to/devengers/vanishing-into-a-meme-blog-coming-out-with-a-career-my-dev-origin-story-lmf",
+     "score": 132,
+     "comments": 53,
+     "author": "Dhruv Jani",
+     "tags": [
+      "devengers",
+      "devjournal",
+      "community",
+      "discuss"
+     ],
+     "desc": "Very few life-changing arcs start with someone clicking on a programming meme in their Google Feed...",
+     "time": 1797532952,
+     "id": "5296088"
+    },
+    {
+     "title": "The Third Cup Has a New Door: Now on GitHub ☕",
+     "url": "https://dev.to/thethirdcup/the-third-cup-has-a-new-door-now-on-github-30he",
+     "score": 132,
+     "comments": 43,
+     "author": "xulingfeng",
+     "tags": [
+      "discuss",
+      "programming",
+      "community",
+      "opensource"
+     ],
+     "desc": "Some cafés have only one door.  You walk in, order a coffee, find a seat, listen to someone else's...",
+     "time": 1797400383,
+     "id": "5269716"
+    },
+    {
+     "title": "A Year in a Galaxy Far, Far Away...",
+     "url": "https://dev.to/gramli/a-year-in-a-galaxy-far-far-away-3cdj",
+     "score": 120,
+     "comments": 39,
+     "author": "Daniel Balcarek",
+     "tags": [
+      "community",
+      "watercooler"
+     ],
+     "desc": "A long time ago, in a codebase far, far away...  For fifteen years, a Jedi Knight had protected the...",
+     "time": 1797577212,
+     "id": "5009344"
+    },
+    {
+     "title": "What Happens When 1,000 People Show Up?",
+     "url": "https://dev.to/codenewbie/what-happens-when-1000-people-show-up-1a5m",
+     "score": 32,
+     "comments": 11,
+     "author": "Lauren Lee👩🏼‍💻",
+     "tags": [
+      "codenewbie",
+      "webperf",
+      "podcast",
+      "beginners"
+     ],
+     "desc": "Hi friends! 👋   Episode 2 of the CodeNewbie Podcast is out 🎉 and this one answers a question I hear...",
+     "time": 1797430023,
+     "id": "5262294"
+    },
+    {
+     "title": "The worst advice juniors get is \"just build something\"",
+     "url": "https://dev.to/maame-codes/the-worst-advice-juniors-get-is-just-build-something-465m",
+     "score": 90,
+     "comments": 69,
+     "author": "Maame Afua A. P. Fordjour ",
+     "tags": [
+      "discuss",
+      "beginners",
+      "career"
+     ],
+     "desc": "Every thread about getting into tech ends the same way. Build something. Put it on GitHub. Employers...",
+     "time": 1797903506,
+     "id": "5333449"
+    },
+    {
+     "title": "Can you prove why your AI declined a customer?",
+     "url": "https://dev.to/startupcafe/can-you-prove-why-your-ai-declined-a-customer-2p00",
+     "score": 132,
+     "comments": 197,
+     "author": "Nnamdi Felix Ibe",
+     "tags": [
+      "discuss",
+      "ai",
+      "programming",
+      "startup"
+     ],
+     "desc": "If your product uses AI to make a decision about a person, write down why it made that decision at...",
+     "time": 1797704394,
+     "id": "5314049"
+    },
+    {
+     "title": "AI Agent Guardrails: The Café's New Barista Did Exactly What It Was Told",
+     "url": "https://dev.to/thethirdcup/ai-agent-guardrails-the-cafes-new-barista-did-exactly-what-it-was-told-430",
+     "score": 146,
+     "comments": 173,
+     "author": "Shubhra Pokhariya",
+     "tags": [
+      "ai",
+      "security",
+      "testing",
+      "discuss"
+     ],
+     "desc": "By 6 AM, Pip had finished every job on the list. No queue. No pending orders. No complaints.  No...",
+     "time": 1797607021,
+     "id": "5301674"
+    },
+    {
+     "title": "is-kit Joins Standard Schema!!! 🎉🐈🚪",
+     "url": "https://dev.to/necoz/is-kit-joins-standard-schema-5o4",
+     "score": 99,
+     "comments": 41,
+     "author": "nyaomaru",
+     "tags": [
+      "typescript",
+      "opensource",
+      "webdev",
+      "necoz"
+     ],
+     "desc": "Hoi hoi! 😸  YAY!!! 🎉🎉🎉  is-kit is now listed on the official Standard Schema website!!!              ...",
+     "time": 1797429367,
+     "id": "5256371"
+    },
+    {
+     "title": "I Hit 10,000 Followers and 50,000 Reads! 🎉",
+     "url": "https://dev.to/akhourianmolkumar/i-hit-10000-followers-and-50000-reads-4pa0",
+     "score": 89,
+     "comments": 145,
+     "author": "Akhouri Anmol Kumar",
+     "tags": [
+      "community",
+      "motivation",
+      "beginners"
+     ],
+     "desc": "I refreshed the page. Then I refreshed it again, because surely dev.to was broken.  It wasn't. 10,000...",
+     "time": 1797419303,
+     "id": "5282331"
+    },
+    {
+     "title": "The Third Cup: Less Is More",
+     "url": "https://dev.to/thethirdcup/the-third-cup-less-is-more-2005",
+     "score": 117,
+     "comments": 60,
+     "author": "xulingfeng",
+     "tags": [
+      "discuss",
+      "ai",
+      "programming",
+      "writing"
+     ],
+     "desc": "When Every Fix Adds Another Rule, Perhaps It's Time to Let Something Go.     Lena arrived earlier...",
+     "time": 1797487257,
+     "id": "5288180"
+    }
+   ]
+  },
+  "lobsters": {
+   "items": [
+    {
+     "title": "The Rising Cost of Securing hyper",
+     "url": "https://seanmonstar.com/blog/rising-cost-of-hyper-security/",
+     "score": 60,
+     "comments": 14,
+     "author": "dureuill",
+     "tags": [
+      "rust",
+      "security"
+     ],
+     "desc": "",
+     "time": 1797941154,
+     "id": "pejtxv"
+    },
+    {
+     "title": "AI in programming languages theory: a position paper",
+     "url": "https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf",
+     "score": 43,
+     "comments": 22,
+     "author": "gasche",
+     "tags": [
+      "ai",
+      "pdf",
+      "plt"
+     ],
+     "desc": "",
+     "time": 1797915584,
+     "id": "azcrgi"
+    },
+    {
+     "title": "Spritely Goblins v0.19.0: End-to-end encrypted relays",
+     "url": "https://spritely.institute/news/spritely-goblins-v0-19-0-end-to-end-encrypted-relays.html",
+     "score": 20,
+     "comments": 1,
+     "author": "robinheghan",
+     "tags": [
+      "networking"
+     ],
+     "desc": "",
+     "time": 1797953420,
+     "id": "ykqvgb"
+    },
+    {
+     "title": "Apple has a private CSS property to add Liquid Glass effects to web content",
+     "url": "https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/",
+     "score": 82,
+     "comments": 22,
+     "author": "calvin",
+     "tags": [
+      "css"
+     ],
+     "desc": "",
+     "time": 1797877607,
+     "id": "xl2iuk"
+    },
+    {
+     "title": "Investigating Pangram's false positives and building my own AI detector",
+     "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+     "score": 34,
+     "comments": 8,
+     "author": "pl",
+     "tags": [
+      "ai"
+     ],
+     "desc": "",
+     "time": 1797912824,
+     "id": "efuanp"
+    },
+    {
+     "title": "The Joy of Missing Out",
+     "url": "https://luminousmen.com/post/the-joy-of-missing-out/",
+     "score": 36,
+     "comments": 11,
+     "author": "aggsol",
+     "tags": [
+      "philosophy"
+     ],
+     "desc": "",
+     "time": 1797896537,
+     "id": "givqzm"
+    },
+    {
+     "title": "Farewell ETAOIN SHRDLU – The last day of hot metal typesetting at the NYT (1978)",
+     "url": "https://vimeo.com/127605643",
+     "score": 12,
+     "comments": 2,
+     "author": "tiago",
+     "tags": [
+      "historical"
+     ],
+     "desc": "<p>This short film, documenting the transition from hot-metal typesetting to a computerized photographic production process, felt as relevant as it could ever be as many of us go through grief over what our craft has become.</p>\n<blockquote>\n<p>The end of an era.<br>\nIt was good while it lasted.<br>\nCrying won’t help.</p>\n</blockquote>\n",
+     "time": 1797939974,
+     "id": "c3miur"
+    },
+    {
+     "title": "Dirigo: A fast and small Clojure HTTP request router engine",
+     "url": "https://www.alexvear.com/blog/dirigo/",
+     "score": 17,
+     "comments": 4,
+     "author": "eaj",
+     "tags": [
+      "clojure"
+     ],
+     "desc": "",
+     "time": 1797928400,
+     "id": "neinfz"
+    },
+    {
+     "title": "2027 will be a pivotal year for Rust",
+     "url": "https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/",
+     "score": 11,
+     "comments": 15,
+     "author": "elihunter173",
+     "tags": [
+      "rust"
+     ],
+     "desc": "",
+     "time": 1797929498,
+     "id": "mywfba"
+    },
+    {
+     "title": "The Death of Flash",
+     "url": "https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/",
+     "score": 53,
+     "comments": 31,
+     "author": "FedericoSchonborn",
+     "tags": [
+      "web"
+     ],
+     "desc": "",
+     "time": 1797873061,
+     "id": "e5wpnr"
+    },
+    {
+     "title": "Curl 2026 unwrapped with graphs",
+     "url": "https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/",
+     "score": 36,
+     "comments": 2,
+     "author": "dhruvp",
+     "tags": [
+      "programming"
+     ],
+     "desc": "",
+     "time": 1797892502,
+     "id": "xplxoo"
+    },
+    {
+     "title": "Unflattening a singleton array to one with 85070591730234615847396907784232501249 elements",
+     "url": "https://futhark-lang.org/blog/2026-12-22-unflatten-and-overflow.html",
+     "score": 9,
+     "comments": 0,
+     "author": "fanf",
+     "tags": [
+      "plt"
+     ],
+     "desc": "",
+     "time": 1797937850,
+     "id": "vrrbj3"
+    },
+    {
+     "title": "The Small Website Discoverability Crisis (2021)",
+     "url": "https://www.marginalia.nu/log/19-website-discoverability-crisis",
+     "score": 40,
+     "comments": 11,
+     "author": "joshleeb",
+     "tags": [
+      "culture"
+     ],
+     "desc": "",
+     "time": 1797907971,
+     "id": "pvn3lv"
+    },
+    {
+     "title": "Only 1024 bytes to reveal your character encoding",
+     "url": "https://pawelgrzybek.com/only-1024-bytes-to-reveal-your-character-encoding/",
+     "score": 3,
+     "comments": 1,
+     "author": "EvanHahn",
+     "tags": [
+      "web"
+     ],
+     "desc": "",
+     "time": 1797945355,
+     "id": "09rm6i"
+    },
+    {
+     "title": "Lockfree Programming: A Mental Model (2023)",
+     "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
+     "score": 39,
+     "comments": 7,
+     "author": "raumzeitkeks",
+     "tags": [
+      "compsci",
+      "performance"
+     ],
+     "desc": "",
+     "time": 1797868217,
+     "id": "raco1t"
+    }
+   ]
+  }
+ },
+ "crypto": [
+  {
+   "id": "bitcoin",
+   "name": "BTC 比特币",
+   "cny": 316091,
+   "change": 4.820632384088705
+  },
+  {
+   "id": "ethereum",
+   "name": "ETH 以太坊",
+   "cny": 10197.88,
+   "change": 2.3655570847159635
+  },
+  {
+   "id": "binancecoin",
+   "name": "BNB 币安币",
+   "cny": 3035.89,
+   "change": 2.672249661214534
+  },
+  {
+   "id": "solana",
+   "name": "SOL",
+   "cny": 394.73,
+   "change": 2.254958096394051
+  },
+  {
+   "id": "ripple",
+   "name": "XRP 瑞波",
+   "cny": 5.14,
+   "change": 2.0141268897148032
+  },
+  {
+   "id": "dogecoin",
+   "name": "DOGE",
+   "cny": 0.333571,
+   "change": 5.065998403592252
+  },
+  {
+   "id": "cardano",
+   "name": "ADA 艾达",
+   "cny": 0.847036,
+   "change": 0.7137585391499653
+  },
+  {
+   "id": "tron",
+   "name": "TRX 波场",
+   "cny": 1.9,
+   "change": 2.243702220692779
+  }
+ ]
+}
