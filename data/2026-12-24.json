@@ -1,0 +1,1095 @@
+{
+ "date": "2026-12-24",
+ "generated_at": "2026-12-24T10:16:01+08:00",
+ "sources": {
+  "hackernews": {
+   "items": [
+    {
+     "title": "We are entering the software singularity",
+     "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+     "score": 413,
+     "comments": 599,
+     "author": "carnevalem",
+     "tags": [],
+     "desc": "",
+     "time": 1797898964,
+     "id": "50999769"
+    },
+    {
+     "title": "Shellvetica",
+     "url": "https://eieio.games/shellvetica/",
+     "score": 940,
+     "comments": 133,
+     "author": "samwho",
+     "tags": [],
+     "desc": "",
+     "time": 1798046028,
+     "id": "51025885"
+    },
+    {
+     "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+     "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+     "score": 223,
+     "comments": 127,
+     "author": "seizethecheese",
+     "tags": [],
+     "desc": "",
+     "time": 1798070012,
+     "id": "51030873"
+    },
+    {
+     "title": "I Stand with ASML",
+     "url": "https://lithowar.com/stand-with-asml/",
+     "score": 84,
+     "comments": 46,
+     "author": "anigbrowl",
+     "tags": [],
+     "desc": "",
+     "time": 1798067410,
+     "id": "51030446"
+    },
+    {
+     "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+     "url": "https://devin.ai/blog/neon-vs-opus",
+     "score": 98,
+     "comments": 35,
+     "author": "gmays",
+     "tags": [],
+     "desc": "",
+     "time": 1798069867,
+     "id": "51030851"
+    },
+    {
+     "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+     "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+     "score": 350,
+     "comments": 167,
+     "author": "hubraumhugo",
+     "tags": [],
+     "desc": "",
+     "time": 1798048010,
+     "id": "51026332"
+    },
+    {
+     "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+     "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+     "score": 114,
+     "comments": 66,
+     "author": "pavel_lishin",
+     "tags": [],
+     "desc": "",
+     "time": 1798060695,
+     "id": "51029028"
+    },
+    {
+     "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+     "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+     "score": 136,
+     "comments": 34,
+     "author": "hasheddan",
+     "tags": [],
+     "desc": "",
+     "time": 1798056131,
+     "id": "51028154"
+    },
+    {
+     "title": "Paged Out Issue #10 [pdf]",
+     "url": "https://pagedout.institute/download/PagedOut_010.pdf",
+     "score": 143,
+     "comments": 11,
+     "author": "todsacerdoti",
+     "tags": [],
+     "desc": "",
+     "time": 1798059450,
+     "id": "51028780"
+    },
+    {
+     "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+     "url": "https://news.ycombinator.com/item?id=51027707",
+     "score": 434,
+     "comments": 179,
+     "author": "stackghost",
+     "tags": [],
+     "desc": "",
+     "time": 1798053981,
+     "id": "51027707"
+    },
+    {
+     "title": "Beating optimized CUDA with ordinary Rust",
+     "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+     "score": 303,
+     "comments": 122,
+     "author": "solaarphunk",
+     "tags": [],
+     "desc": "",
+     "time": 1798043360,
+     "id": "51025260"
+    },
+    {
+     "title": "Exercise does not cause atrial fibrillation in men, new research suggests",
+     "url": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
+     "score": 72,
+     "comments": 28,
+     "author": "PaulHoule",
+     "tags": [],
+     "desc": "",
+     "time": 1798059881,
+     "id": "51028871"
+    },
+    {
+     "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+     "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+     "score": 114,
+     "comments": 61,
+     "author": "rtam07",
+     "tags": [],
+     "desc": "",
+     "time": 1798055785,
+     "id": "51028083"
+    },
+    {
+     "title": "Integer Factorization Reduces to Finding Nash Equilibrium",
+     "url": "https://hexagonmath.org/2612.06298v1",
+     "score": 68,
+     "comments": 11,
+     "author": "csheehan10",
+     "tags": [],
+     "desc": "",
+     "time": 1798058735,
+     "id": "51028661"
+    },
+    {
+     "title": "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes",
+     "url": "https://nissestyrelsen.dk/en/index.html",
+     "score": 8,
+     "comments": 2,
+     "author": "bryanrasmussen",
+     "tags": [],
+     "desc": "",
+     "time": 1798073446,
+     "id": "51031398"
+    },
+    {
+     "title": "Ono-Sendai Model 7",
+     "url": "https://runbeyondreality.com/",
+     "score": 28,
+     "comments": 13,
+     "author": "adrianhon",
+     "tags": [],
+     "desc": "",
+     "time": 1798067166,
+     "id": "51030392"
+    },
+    {
+     "title": "The Tragedy of WebRTC",
+     "url": "https://pion.ly/blog/the-tragedy-of-webrtc/",
+     "score": 54,
+     "comments": 20,
+     "author": "Sean-Der",
+     "tags": [],
+     "desc": "",
+     "time": 1798063942,
+     "id": "51029680"
+    },
+    {
+     "title": "Deterministic GPU training and inference with integers instead of floats",
+     "url": "https://github.com/dj-haley/nocklayer",
+     "score": 15,
+     "comments": 4,
+     "author": "sumbry",
+     "tags": [],
+     "desc": "",
+     "time": 1797951702,
+     "id": "51007683"
+    },
+    {
+     "title": "What happened to SkyMall's IP addresses?",
+     "url": "https://quin.fyi/posts/skymall.html",
+     "score": 132,
+     "comments": 41,
+     "author": "todsacerdoti",
+     "tags": [],
+     "desc": "",
+     "time": 1798048719,
+     "id": "51026488"
+    },
+    {
+     "title": "Where the joules go in verified code: Rattle's zlib, measured",
+     "url": "https://chakibbelgaid.com/writing/rattle-zlib-energy/",
+     "score": 4,
+     "comments": 0,
+     "author": "chakibbelgaid",
+     "tags": [],
+     "desc": "",
+     "time": 1797953333,
+     "id": "51008110"
+    }
+   ]
+  },
+  "github": {
+   "items": [
+    {
+     "title": "the-shop/mitnc",
+     "url": "https://github.com/the-shop/mitnc",
+     "score": 23519,
+     "comments": 191,
+     "author": "the-shop",
+     "tags": [],
+     "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+     "time": 1797686689,
+     "id": "1503277210"
+    },
+    {
+     "title": "21ar/open-ui",
+     "url": "https://github.com/21ar/open-ui",
+     "score": 3660,
+     "comments": 3,
+     "author": "21ar",
+     "tags": [
+      "Python"
+     ],
+     "desc": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+     "time": 1797833706,
+     "id": "1505220364"
+    },
+    {
+     "title": "Bndrwe/bob",
+     "url": "https://github.com/Bndrwe/bob",
+     "score": 3523,
+     "comments": 41,
+     "author": "Bndrwe",
+     "tags": [
+      "Python"
+     ],
+     "desc": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
+     "time": 1797627408,
+     "id": "1502548912"
+    },
+    {
+     "title": "khanhduytran0/3uFPSync",
+     "url": "https://github.com/khanhduytran0/3uFPSync",
+     "score": 2090,
+     "comments": 1,
+     "author": "khanhduytran0",
+     "tags": [
+      "Python"
+     ],
+     "desc": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+     "time": 1797674838,
+     "id": "1503106147"
+    },
+    {
+     "title": "PycKamil/skyfall",
+     "url": "https://github.com/PycKamil/skyfall",
+     "score": 1976,
+     "comments": 48,
+     "author": "PycKamil",
+     "tags": [
+      "Swift"
+     ],
+     "desc": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+     "time": 1797720306,
+     "id": "1503764845"
+    },
+    {
+     "title": "Sudhendra/pretrain-index",
+     "url": "https://github.com/Sudhendra/pretrain-index",
+     "score": 1773,
+     "comments": 3,
+     "author": "Sudhendra",
+     "tags": [
+      "TypeScript"
+     ],
+     "desc": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+     "time": 1797714854,
+     "id": "1503702522"
+    },
+    {
+     "title": "RitOnchain/opentick",
+     "url": "https://github.com/RitOnchain/opentick",
+     "score": 1470,
+     "comments": 8,
+     "author": "RitOnchain",
+     "tags": [
+      "HTML"
+     ],
+     "desc": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
+     "time": 1797704580,
+     "id": "1503565304"
+    },
+    {
+     "title": "whstudio123/ChipCell",
+     "url": "https://github.com/whstudio123/ChipCell",
+     "score": 1076,
+     "comments": 1,
+     "author": "whstudio123",
+     "tags": [
+      "C"
+     ],
+     "desc": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.",
+     "time": 1797847252,
+     "id": "1505450793"
+    },
+    {
+     "title": "qybaihe/skyphone",
+     "url": "https://github.com/qybaihe/skyphone",
+     "score": 987,
+     "comments": 5,
+     "author": "qybaihe",
+     "tags": [
+      "Rust"
+     ],
+     "desc": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
+     "time": 1797784708,
+     "id": "1504593201"
+    },
+    {
+     "title": "soci-art/3uFPSync-iOS",
+     "url": "https://github.com/soci-art/3uFPSync-iOS",
+     "score": 976,
+     "comments": 0,
+     "author": "soci-art",
+     "tags": [
+      "Swift"
+     ],
+     "desc": "移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。 Port of upstream 3uFPSync with aid native encrypted IPA + 3uTools c1f2 dual-channel install, on-device wireless pairing and built-in loopback.",
+     "time": 1797709313,
+     "id": "1503632356"
+    },
+    {
+     "title": "LEXUGE/robotic",
+     "url": "https://github.com/LEXUGE/robotic",
+     "score": 875,
+     "comments": 6,
+     "author": "LEXUGE",
+     "tags": [],
+     "desc": "Block known Anthropic source networks",
+     "time": 1797765813,
+     "id": "1504282385"
+    },
+    {
+     "title": "Taichu-AI/ZDTaichu5.1-4B",
+     "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
+     "score": 772,
+     "comments": 0,
+     "author": "Taichu-AI",
+     "tags": [
+      "Python"
+     ],
+     "desc": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
+     "time": 1797606716,
+     "id": "1502197773"
+    },
+    {
+     "title": "shellus/phonelink",
+     "url": "https://github.com/shellus/phonelink",
+     "score": 768,
+     "comments": 1,
+     "author": "shellus",
+     "tags": [
+      "Java"
+     ],
+     "desc": "把备用安卓机变成主力机里的第二部手机：客户端锁屏来电与网页双向通话、收发短信、远程切换 eSIM。Self-hosted Android calls, SMS & eSIM switching over WebRTC.",
+     "time": 1797638083,
+     "id": "1502681567"
+    },
+    {
+     "title": "southforemancrack/Lossless-Scaling-Desktop",
+     "url": "https://github.com/southforemancrack/Lossless-Scaling-Desktop",
+     "score": 746,
+     "comments": 0,
+     "author": "southforemancrack",
+     "tags": [
+      "HTML"
+     ],
+     "desc": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+     "time": 1798048847,
+     "id": "1509043288"
+    },
+    {
+     "title": "JoasASantos/artex-arsenal-kit",
+     "url": "https://github.com/JoasASantos/artex-arsenal-kit",
+     "score": 698,
+     "comments": 1,
+     "author": "JoasASantos",
+     "tags": [
+      "Python"
+     ],
+     "desc": "Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, macOS and Linux.",
+     "time": 1797554809,
+     "id": "1501384245"
+    },
+    {
+     "title": "nyomisellers/WinRAR-Archive-Fix-Helper-v2.0.1",
+     "url": "https://github.com/nyomisellers/WinRAR-Archive-Fix-Helper-v2.0.1",
+     "score": 635,
+     "comments": 0,
+     "author": "nyomisellers",
+     "tags": [],
+     "desc": "Open-source Windows helper & patch utility fixing archive extraction hangs, long path errors, and CLI workflow bugs in WinRAR",
+     "time": 1797591235,
+     "id": "1501907226"
+    },
+    {
+     "title": "TestingSpecialist999/Global-AI-API-Gateway-Rankings",
+     "url": "https://github.com/TestingSpecialist999/Global-AI-API-Gateway-Rankings",
+     "score": 632,
+     "comments": 5,
+     "author": "TestingSpecialist999",
+     "tags": [],
+     "desc": "关键词：AI 中转 · API 中转 · GPT 中转 · 大模型 API 排行 · 中转站排行榜 · AI中转站排行榜 · 最好用的AI中转站 · 国内AI中转站排行榜 · 全网最全AI中转站 · AI中转站推荐 · 真实AI中转站 · AI中转站 · AI中转站攻略 · 满血AI中转站 · 国内用户使用GPT · 国内AI中转站 · OpenAI API Proxy 排行 · Claude API 中转 · Claude Code 中转 · Codex 中转 · Codex API 中转 · 国内无法支付 OpenAI API 怎么办 · 找 ChatGPT API 优惠 · GPT API 便宜用法 · 全球AI中转站排行榜 · 海外AI中转站推荐 · 国内好用的AI中转站 · ",
+     "time": 1797584871,
+     "id": "1501796371"
+    },
+    {
+     "title": "cicinauramaya/NemesIIS-Mitigation",
+     "url": "https://github.com/cicinauramaya/NemesIIS-Mitigation",
+     "score": 549,
+     "comments": 0,
+     "author": "cicinauramaya",
+     "tags": [],
+     "desc": "Automated mitigation, hardening, and remediation tool to protect Microsoft IIS and ASP.NET servers against the NemesIIS (CVE-2026-142748) RCE vulnerability.",
+     "time": 1797798983,
+     "id": "1504807038"
+    },
+    {
+     "title": "Sujalx77/Rustyrar",
+     "url": "https://github.com/Sujalx77/Rustyrar",
+     "score": 519,
+     "comments": 6,
+     "author": "Sujalx77",
+     "tags": [
+      "Rust"
+     ],
+     "desc": "Fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2",
+     "time": 1797751969,
+     "id": "1504098154"
+    },
+    {
+     "title": "thom-heinrich/piratecontextprotocol",
+     "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+     "score": 514,
+     "comments": 5,
+     "author": "thom-heinrich",
+     "tags": [
+      "Python"
+     ],
+     "desc": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do.",
+     "time": 1797769423,
+     "id": "1504335604"
+    }
+   ]
+  },
+  "v2ex": {
+   "items": [
+    {
+     "title": "A6API：每天可领 1000 万 token，万家商家比价，留言 ID 再加 1000 万",
+     "url": "https://www.v2ex.com/t/1266936",
+     "score": 0,
+     "comments": 254,
+     "author": "sengchuary",
+     "tags": [
+      "推广"
+     ],
+     "desc": "开门见山：这是我自己做的站，推广帖，不感兴趣直接划走就行。\r\n\r\n这次主要更新免费额度：注册后每天可以在站内领取 1000 万 token 先试用。在本帖留言你的 A6API 用户编号，我核对后会再加 1000 万。同一账号只加一次，批量处理，不是实时到账。\r\n\r\n网站：https://a6api.ai\r\n\r\nA6AP",
+     "time": 1798004571,
+     "id": "1266936"
+    },
+    {
+     "title": "两个月前还在劝大家别换车，昨天老婆给我换了辆 SU7",
+     "url": "https://www.v2ex.com/t/1266945",
+     "score": 0,
+     "comments": 185,
+     "author": "clacf",
+     "tags": [
+      "汽车"
+     ],
+     "desc": "前情提要：[考虑再三，我发现，不换车最省钱](https://www.v2ex.com/t/1248672)\r\n\r\n本来我是计划 all in QQQ，骑电动车上下班，能省就省，早日实现财富自由。\r\n\r\n由于油价太高，我的老宝马基本上不开。结果就是老婆整天坐着我的电动车，风里来，雨里去。\r\n\r\n最近这边下了场雪，一早上",
+     "time": 1798005993,
+     "id": "1266945"
+    },
+    {
+     "title": "相亲对象说我不会来事",
+     "url": "https://www.v2ex.com/t/1266868",
+     "score": 0,
+     "comments": 155,
+     "author": "chunqiuyiyu",
+     "tags": [
+      "生活"
+     ],
+     "desc": "今年的冬天，不知为何，格外寒冷。\r\n\r\n前几年，我的电脑还在卧室里面放着，客厅炉子生上火后，把卧室门打开就行了。今年实在扛不住，早早就把电脑搬了出来。幸好客厅足够大，炉子北边是我小小的工作间，南边摆着沙发与电视。\r\n\r\n前几天晚饭后，家里来了位客人，论辈分，我得叫他一声爷爷。爷爷和老爸一边看电视，一边聊天。我正坐在电脑",
+     "time": 1797993671,
+     "id": "1266868"
+    },
+    {
+     "title": "今年你换手机了吗？",
+     "url": "https://www.v2ex.com/t/1266857",
+     "score": 0,
+     "comments": 128,
+     "author": "JaneHan",
+     "tags": [
+      "问与答"
+     ],
+     "desc": "公司强制不允许使用水果设备，给了华为的优惠券，但是对于换机而已九牛一毛，远不如平台优惠划算。\r\n\r\n顶着巨大的逆反心理换了小米 18 pro，幸好碰到了一家线下店搞活动：国补券 + 以旧换新券 + 旧机折价比线上便宜很多。\r\n\r\n系统的切换还是很让我难受的，各种问题层出，数据丢失，操作不顺，😔。",
+     "time": 1797992425,
+     "id": "1266857"
+    },
+    {
+     "title": "[HyperAPI 中转站]的老友们来领鸡蛋了，评论留 ID，送$15 体验额度",
+     "url": "https://www.v2ex.com/t/1266858",
+     "score": 0,
+     "comments": 105,
+     "author": "WinterLord",
+     "tags": [
+      "推广"
+     ],
+     "desc": "站点： https://hyperapi.cc\r\n\r\n欢迎加 QQ 群一起交流：1095326876",
+     "time": 1797992553,
+     "id": "1266858"
+    },
+    {
+     "title": "做了个换发型换五官的 app 上架后曝光量为 0",
+     "url": "https://www.v2ex.com/t/1266877",
+     "score": 0,
+     "comments": 103,
+     "author": "webhub123",
+     "tags": [
+      "分享创造"
+     ],
+     "desc": "### 1 实现效果\r\n\r\n3 年前的想法，最近终于做出来了，看了几十篇论文，改了几十稿，最后还是借助强大的 Gemini neno 完整实现了并且上架了，但是感觉有点落寞，费了天大的劲，醒来已是黄昏。我将分享一些经历，可以作为各位大佬踏上这条路的行动参考。\r\n\r\n效果图\r\n![发型图](https://file.ma",
+     "time": 1797994565,
+     "id": "1266877"
+    },
+    {
+     "title": "再一次被学历卡了",
+     "url": "https://www.v2ex.com/t/1266890",
+     "score": 0,
+     "comments": 93,
+     "author": "xqf1126",
+     "tags": [
+      "职场话题"
+     ],
+     "desc": "一面线上都聊得很好，这家工资也给的 3 到 4w 然后 14 薪，然后到了发现公司确实很大肉眼可见的很可以，然后就是先填登记表，我简历写的吉林大学四年本科，实际是自考，填写的时候我如实勾选了自考，然后 hr 看了后说和简历不一样，写在脸上的无奈说可能不太行我就知道了寒暄下准备走，她说等下她又去办公室了找人聊了下，等了会",
+     "time": 1797995587,
+     "id": "1266890"
+    },
+    {
+     "title": "阔直板，这种手机形态会火吗？",
+     "url": "https://www.v2ex.com/t/1266855",
+     "score": 0,
+     "comments": 63,
+     "author": "jacketma",
+     "tags": [
+      "硬件"
+     ],
+     "desc": "iPhone duo, huawei pure x view / osta o1 让阔直板这种手机新形态，成了新机型的热点。\r\n\r\n凉透了的酷派，都借助 coolpad x wide 原地卖爆了。\r\n\r\n荣耀 honor x10 note 已经上线预售了，7.5 寸阔直屏，遗憾的是据说处理器太拉了。\r\n\r\niphone",
+     "time": 1797992185,
+     "id": "1266855"
+    }
+   ]
+  },
+  "reddit": {
+   "items": []
+  },
+  "devto": {
+   "items": [
+    {
+     "title": "I'm going on parental leave",
+     "url": "https://dev.to/ben/im-going-on-parental-leave-41kg",
+     "score": 170,
+     "comments": 40,
+     "author": "Ben Halpern",
+     "tags": [
+      "devjournal",
+      "news",
+      "watercooler",
+      "sideprojects"
+     ],
+     "desc": "I'll be offline for a couple of months starting any day now. The rest of the team will be picking up...",
+     "time": 1797879901,
+     "id": "5331622"
+    },
+    {
+     "title": "What's Your Chinese Zodiac Animal? Join The Third Cup's New Year Postcard Event",
+     "url": "https://dev.to/thethirdcup/whats-your-chinese-zodiac-animal-join-the-third-cups-new-year-postcard-event-1o94",
+     "score": 152,
+     "comments": 141,
+     "author": "xulingfeng",
+     "tags": [
+      "community",
+      "discuss",
+      "showdev",
+      "culture"
+     ],
+     "desc": "Find your Chinese zodiac animal and make a bilingual Lunar New Year postcard at The Third Cup’s first...",
+     "time": 1797927016,
+     "id": "5335537"
+    },
+    {
+     "title": "What was your win this week?!",
+     "url": "https://dev.to/devteam/what-was-your-win-this-week-4nn1",
+     "score": 106,
+     "comments": 65,
+     "author": "Jess Lee",
+     "tags": [
+      "weeklyretro"
+     ],
+     "desc": "👋👋👋👋 Looking back on your week -- what was something you're proud of? All wins count -- big or small...",
+     "time": 1797602400,
+     "id": "5077195"
+    },
+    {
+     "title": "Dev Opportunity Radar #30: $100K AWS Amplify Competition, Shopify Dev Degree, and AAIF Ambassador Program",
+     "url": "https://dev.to/devengers/dev-opportunity-radar-30-100k-aws-amplify-competition-shopify-dev-degree-and-aaif-ambassador-59d7",
+     "score": 88,
+     "comments": 28,
+     "author": "Hemapriya Kanagala",
+     "tags": [
+      "discuss",
+      "community",
+      "opportunities",
+      "resources"
+     ],
+     "desc": "TL;DR  Welcome back to Dev Opportunity Radar 💙  This is a weekly series where I share opportunities,...",
+     "time": 1797618440,
+     "id": "5305907"
+    },
+    {
+     "title": "The worst advice juniors get is \"just build something\"",
+     "url": "https://dev.to/maame-codes/the-worst-advice-juniors-get-is-just-build-something-465m",
+     "score": 133,
+     "comments": 92,
+     "author": "Maame Afua A. P. Fordjour ",
+     "tags": [
+      "discuss",
+      "beginners",
+      "career"
+     ],
+     "desc": "Every thread about getting into tech ends the same way. Build something. Put it on GitHub. Employers...",
+     "time": 1797903506,
+     "id": "5333449"
+    },
+    {
+     "title": "Vanishing Into a Meme Blog, Coming Out With a Career: My DEV Origin Story",
+     "url": "https://dev.to/devengers/vanishing-into-a-meme-blog-coming-out-with-a-career-my-dev-origin-story-lmf",
+     "score": 134,
+     "comments": 53,
+     "author": "Dhruv Jani",
+     "tags": [
+      "devengers",
+      "devjournal",
+      "community",
+      "discuss"
+     ],
+     "desc": "Very few life-changing arcs start with someone clicking on a programming meme in their Google Feed...",
+     "time": 1797532952,
+     "id": "5296088"
+    },
+    {
+     "title": "A Year in a Galaxy Far, Far Away...",
+     "url": "https://dev.to/gramli/a-year-in-a-galaxy-far-far-away-3cdj",
+     "score": 123,
+     "comments": 40,
+     "author": "Daniel Balcarek",
+     "tags": [
+      "community",
+      "watercooler"
+     ],
+     "desc": "A long time ago, in a codebase far, far away...  For fifteen years, a Jedi Knight had protected the...",
+     "time": 1797577212,
+     "id": "5009344"
+    },
+    {
+     "title": "Can you prove why your AI declined a customer?",
+     "url": "https://dev.to/startupcafe/can-you-prove-why-your-ai-declined-a-customer-2p00",
+     "score": 147,
+     "comments": 259,
+     "author": "Nnamdi Felix Ibe",
+     "tags": [
+      "discuss",
+      "ai",
+      "programming",
+      "startup"
+     ],
+     "desc": "If your product uses AI to make a decision about a person, write down why it made that decision at...",
+     "time": 1797704394,
+     "id": "5314049"
+    },
+    {
+     "title": "DEVengers Weekly #2 | 6 Top 7 Wins, Early Access Pro Org & 200-Star Open Source",
+     "url": "https://dev.to/devengers/devengers-weekly-2-6-top-7-wins-early-access-pro-org-200-star-open-source-1md1",
+     "score": 93,
+     "comments": 11,
+     "author": "Dhruv Jani",
+     "tags": [
+      "devengers",
+      "opensource",
+      "discuss",
+      "newsletter"
+     ],
+     "desc": "DEVengers, Deploy! 🚀  Welcome to Issue #2 of DEVengers Weekly — our community-run digest spotlighting...",
+     "time": 1797946117,
+     "id": "5328394"
+    },
+    {
+     "title": "AI Agent Guardrails: The Café's New Barista Did Exactly What It Was Told",
+     "url": "https://dev.to/thethirdcup/ai-agent-guardrails-the-cafes-new-barista-did-exactly-what-it-was-told-430",
+     "score": 156,
+     "comments": 191,
+     "author": "Shubhra Pokhariya",
+     "tags": [
+      "ai",
+      "security",
+      "testing",
+      "discuss"
+     ],
+     "desc": "By 6 AM, Pip had finished every job on the list. No queue. No pending orders. No complaints.  No...",
+     "time": 1797607021,
+     "id": "5301674"
+    },
+    {
+     "title": "The Third Cup: Less Is More",
+     "url": "https://dev.to/thethirdcup/the-third-cup-less-is-more-2005",
+     "score": 117,
+     "comments": 60,
+     "author": "xulingfeng",
+     "tags": [
+      "discuss",
+      "ai",
+      "programming",
+      "writing"
+     ],
+     "desc": "When Every Fix Adds Another Rule, Perhaps It's Time to Let Something Go.     Lena arrived earlier...",
+     "time": 1797487257,
+     "id": "5288180"
+    },
+    {
+     "title": "🐾 DEV Pet Corner #11: Show Us Your Pets!",
+     "url": "https://dev.to/hemapriya_kanagala/dev-pet-corner-11-show-us-your-pets-1mn5",
+     "score": 95,
+     "comments": 21,
+     "author": "Hemapriya Kanagala",
+     "tags": [
+      "discuss",
+      "community",
+      "watercooler",
+      "pets"
+     ],
+     "desc": "TL;DR  DEV Pet Corner is back for another Sunday! It's a weekly series where we take a little break...",
+     "time": 1797791195,
+     "id": "5321137"
+    },
+    {
+     "title": "Execution Is Cheap Now. Attention Isn't.",
+     "url": "https://dev.to/dannwaneri/execution-is-cheap-now-attention-isnt-5dgl",
+     "score": 76,
+     "comments": 59,
+     "author": "Daniel Nwaneri",
+     "tags": [
+      "discuss",
+      "ai",
+      "productivity",
+      "programming"
+     ],
+     "desc": "I'm more productive with AI, but I'm noticing it also adds more context switching in my day....",
+     "time": 1797590700,
+     "id": "5302440"
+    },
+    {
+     "title": "Leaving a \"Good Enough\" Job Is Weirdly Harder Than Leaving a Bad One",
+     "url": "https://dev.to/itsugo/leaving-a-good-enough-job-is-weirdly-harder-than-leaving-a-bad-one-4chg",
+     "score": 35,
+     "comments": 17,
+     "author": "Aryan Choudhary",
+     "tags": [
+      "discuss",
+      "career",
+      "careerdevelopment",
+      "mentalhealth"
+     ],
+     "desc": "Everyone talks about getting out of your comfort zone, but nobody really talks about how weird that...",
+     "time": 1797688426,
+     "id": "5250170"
+    },
+    {
+     "title": "Don't Copy My CLAUDE.md — Install the Synthetic Scars Sourdough Starter Kit Instead",
+     "url": "https://dev.to/gde/dont-copy-my-claudemd-install-the-synthetic-scars-sourdough-starter-kit-instead-4kdb",
+     "score": 57,
+     "comments": 96,
+     "author": "Randal L. Schwartz",
+     "tags": [
+      "ai",
+      "programming",
+      "productivity",
+      "softwareengineering"
+     ],
+     "desc": "Why copying someone else's static AI rules file rots on contact, and how a 10-second install of the Synthetic Scars Sourdough Starter Kit gives Antigravity, Claude Code, Codex, Cursor, and Gemini CLI a declarative Makefile DAG, an onboarding interview, and your own domain scars.",
+     "time": 1797725947,
+     "id": "5315522"
+    }
+   ]
+  },
+  "lobsters": {
+   "items": [
+    {
+     "title": "What the hell happened to SkyMall's IP addresses?",
+     "url": "https://quin.fyi/posts/skymall.html",
+     "score": 44,
+     "comments": 1,
+     "author": "Quin",
+     "tags": [
+      "networking"
+     ],
+     "desc": "",
+     "time": 1798025491,
+     "id": "92kjv2"
+    },
+    {
+     "title": "The Shellvetica Font Operating System",
+     "url": "https://eieio.games/shellvetica/",
+     "score": 55,
+     "comments": 0,
+     "author": "gavinmorrow",
+     "tags": [
+      "programming"
+     ],
+     "desc": "",
+     "time": 1798034434,
+     "id": "s1pwtn"
+    },
+    {
+     "title": "Radicle 1.11.0",
+     "url": "https://radicle.dev/2026/12/23/radicle-1.11.0.html",
+     "score": 32,
+     "comments": 5,
+     "author": "winter",
+     "tags": [
+      "release",
+      "vcs"
+     ],
+     "desc": "",
+     "time": 1798030727,
+     "id": "q0miir"
+    },
+    {
+     "title": "Please just email me security reports",
+     "url": "https://lobste.rs/s/u6lrzv",
+     "score": 134,
+     "comments": 26,
+     "author": "pushcx",
+     "tags": [
+      "meta",
+      "security"
+     ],
+     "desc": "<p>Quick reminder. <a href=\"https://lobste.rs/~pushcx#:~:text=E%2Dmail%20my%20first%20name%20@push.cx%20regarding%20site%20security\" rel=\"ugc\">My profile</a> and our repo's <a href=\"https://github.com/lobsters/lobsters/blob/main/SECURITY.md\" rel=\"ugc\">SECURITY.txt</a> have said for years to email me to report potential security problems. Like every open source maintainer, I've seen a <a href=\"https://lobste.rs/c/c2z24c\" rel=\"ugc\">sharp increase in reports</a> this year. I take security reports seriously, I try to give credit how people prefer (not at all, in the commit message, with a hatted comment on their blog post submitted to the site, in a reference letter). I'm not any kind of security expert (obvious from the commit log) or especially familiar with security culture norms, but please don't do whatever this is. Because Lobsters is an entirely noncommercial hobby project I can post about this and as promised get blacklisted, even get 0-days dumped or sold. But please just talk to me instead.</p>\n<blockquote>\n<p>From: KVC Onboarding <a href=\"mailto:kvc-onboarding@kohirc.com\" rel=\"ugc\">kvc-onboarding@kohirc.com</a>\nTo: <a href=\"mailto:peter@push.cx\" rel=\"ugc\">peter@push.cx</a>\nSubject: [Kohi Vulnerability Coordination] 55 validated security finding(s) in\nLobsters: one in full, the rest when you join KVC\nDate: Wed, 23 Dec 2026 08:28:19 -0000\nMessage-ID: <a href=\"mailto:179801449961.1.15554910020805703304@kohirc.com\" rel=\"ugc\">179801449961.1.15554910020805703304@kohirc.com</a>\nAuto-Submitted: auto-generated\nX-KVC-Outbox: 147\nList-Unsubscribe:\n<a href=\"https://kvc.bspider.io/onboarding/stop/%5Bredacted%5D\" rel=\"ugc\">https://kvc.bspider.io/onboarding/stop/[redacted]</a>\nMIME-Version: 1.0\nContent-Type: multipart/alternative;\nboundary=\"===============1631897850369701923==\"\nLines: 2203\nTags: $HasAttachment</p>\n<p>KVC</p>\n<p>Kohi Vulnerability Coordination</p>\n<p>Validated findings for Lobsters</p>\n<p>Hello Lobsters, Blue Spider, an automated source-code auditor, found and proved 55 validated finding(s) in Lobsters 9a4b9e7, pinned to commit 9a4b9e74b291, filed as KVC-2026-01161 to KVC-2026-01215. We coordinate the disclosure, free of charge, so you can fix it before it is public.</p>\n<p>New to KVC? The Guide (<a href=\"https://kvc.bspider.io/guide\" rel=\"ugc\">https://kvc.bspider.io/guide</a>) walks through every step, from this email to publication, with the dates.</p>\n<p>High: 2 Medium: 38 Low: 14</p>\n<p>One finding in full</p>\n<p>This first email shows one finding in full, handpicked by KRC to show that the findings are real: Unused ActiveStorage routes let anonymous visitors write arbitrary files into the volume that holds the SQLite databases (High, CWE-770, KVC-2026-01162). Its write-up, the working proof of concept, the exact request and response and the evidence are in one password-protected zip held on KVC. We send the link, never the file.</p>\n<p>Download the evidence (.zip) (<a href=\"https://kvc.bspider.io/bundle/%5Bredacted%5D\" rel=\"ugc\">https://kvc.bspider.io/bundle/[redacted]</a>)</p>\n<p>Password: [redacted]</p>\n<p>The other 54 findings</p>\n<p>What they are, by class of weakness. No title and no detail of them is given before Lobsters has joined; each opens on your KVC dashboard once it has.</p>\n<p>Weakness  Severity  Found</p>\n<p>CWE-407 Inefficient Algorithmic Complexity  High 1</p>\n<p>CWE-863 Incorrect Authorization  Medium 4 Low 1 5</p>\n<p>CWE-200 Information Disclosure  Medium 4</p>\n<p>CWE-602 Client-Side Enforcement of Server-Side Security  Medium 1 Low 2 Unrated 1 4</p>\n<p>CWE-770 Allocation of Resources Without Limits or Throttling  Medium 4</p>\n<p>CWE-841 Improper Enforcement of Behavioral Workflow  Medium 3</p>\n<p>CWE-345 Insufficient Verification of Data Authenticity  Medium 2</p>\n<p>CWE-672 Operation on a Resource after Expiration or Release  Medium 2</p>\n<p>CWE-799 Improper Control of Interaction Frequency  Medium 2</p>\n<p>CWE-1462 Improper Session Management  Medium 1 Low 1 2</p>\n<p>CWE-201 Insertion of Sensitive Information Into Sent Data  Medium 1</p>\n<p>CWE-204 Observable Response Discrepancy  Medium 1</p>\n<p>CWE-213 Exposure of Sensitive Information Due to Incompatible Policies  Medium 1</p>\n<p>CWE-294 Authentication Bypass by Capture-replay  Medium 1</p>\n<p>CWE-319 Cleartext Transmission of Sensitive Information  Medium 1</p>\n<p>CWE-349 Acceptance of Extraneous Untrusted Data With Trusted Data  Medium 1</p>\n<p>CWE-352 Cross-Site Request Forgery (CSRF)  Medium 1</p>\n<p>CWE-598 Use of HTTP Request With Sensitive Query String  Medium 1</p>\n<p>CWE-620 Unverified Password Change  Medium 1</p>\n<p>CWE-640 Weak Password Recovery Mechanism for Forgotten Password  Medium 1</p>\n<p>CWE-650 Trusting HTTP Permission Methods on the Server Side  Medium 1</p>\n<p>CWE-703 Improper Check or Handling of Exceptional Conditions  Medium 1</p>\n<p>CWE-807 Reliance on Untrusted Inputs in a Security Decision  Medium 1</p>\n<p>CWE-918 Server-Side Request Forgery (SSRF)  Medium 1</p>\n<p>CWE-1188 Initialization of a Resource with an Insecure Default  Medium 1</p>\n<p>CWE-367 Time-of-check Time-of-use (TOCTOU) Race Condition  Low 2</p>\n<p>CWE-93 Improper Neutralization of CRLF Sequences  Low 1</p>\n<p>CWE-223 Omission of Security-relevant Information  Low 1</p>\n<p>CWE-288 Authentication Bypass Using an Alternate Path or Channel  Low 1</p>\n<p>CWE-359 Exposure of Private Personal Information to an Unauthorized Actor  Low 1</p>\n<p>CWE-451 User Interface (UI) Misrepresentation of Critical Information  Low 1</p>\n<p>CWE-697 Incorrect Comparison  Low 1</p>\n<p>CWE-837 Improper Enforcement of a Single, Unique Action  Low 1</p>\n<p>CWE-1220 Insufficient Granularity of Access Control  Low 1</p>\n<p>Answer each finding, report the fix and reach disclosure in your KVC dashboard, with the people of your organisation you invite. One place for every finding about your software, now and later.</p>\n<p>Join KVC (<a href=\"https://kvc.bspider.io/invite/%5Bredacted%5D\" rel=\"ugc\">https://kvc.bspider.io/invite/[redacted]</a>)</p>\n<p>21 days to join, then 45 days for each finding</p>\n<p>Lobsters has 21 days from this email to join KVC: the last day is 13 January 2027. That time is for joining, not for fixing. Each finding's 45 days start the moment someone from Lobsters joins through the link in this email, the finding shown in full included; when they end, a finding not fixed is published in full with its proof of concept. Nothing extends either clock. A finding you report fixed before then is published with your fix.</p>\n<p>What not joining costs</p>\n<p>A blacklist, and full disclosure. If nobody from Lobsters has joined by 13 January 2027, Lobsters is blacklisted on KVC and every finding in github.com/lobsters/lobsters is published in full, with its proof of concept. A vendor with reputation on KVC is first restricted, as a warning.</p>\n<p>Your whole software line. A blacklist is the vendor's, not one product's: it covers every software Lobsters publishes, also what it releases later. Each is rated \"Acted in bad faith\" on KVC, the blacklist has no end date, and the operators of that software are warned.</p>\n<p>Mothra. A finding that leaves coordination may be sold on the Mothra marketplace instead of being coordinated with you.</p>\n<p>What joining gives</p>\n<p>A public ranking that speaks for you. KVC ranks vendors by how they answer and fix. Every answer and every fix earns Lobsters points, and the people who run your software see them.</p>\n<p>A free full audit. Fix 70 percent of an audit's findings through Mutual Coordination (your fix, confirmed by both sides and signed off by you by email) and Lobsters earns one full Blue Spider audit of any codebase it owns, free of charge.</p>\n<p>Where coordination happens</p>\n<p>On KVC, and nowhere else. Kohi Research Collective coordinates every finding on KVC. It does not move a case to Lobsters's own ticketing system, to HackerOne, Bugcrowd or any other bug-bounty or vendor platform, and files no report there. Replies to this email are not read: once Lobsters has joined, every finding is answered on KVC, in its own thread.</p>\n<p>Paid work. Coordination costs nothing. If Lobsters wants Kohi Research Collective's paid work, an audit of another codebase, a re-test of a fix or ongoing auditing, write to <a href=\"mailto:kvc@kohirc.com\" rel=\"ugc\">kvc@kohirc.com</a>.</p>\n<p>Reminders, and opting out</p>\n<p>Until someone from Lobsters has joined, KVC writes to this address again on day 7 (30 December 2026), day 14 (06 January 2027) and day 19 (11 January 2027). The reminders stop the moment someone joins.</p>\n<p>Opt out of onboarding (<a href=\"https://kvc.bspider.io/onboarding/stop/%5Bredacted%5D\" rel=\"ugc\">https://kvc.bspider.io/onboarding/stop/[redacted]</a>) only to refuse coordination: Lobsters is then blacklisted on KVC at once and cannot join afterwards, the links to join in KVC's emails stop working, and on 13 January 2027 every finding is published in full, with its proof of concept, or sold on the Mothra marketplace. The emails stop with it.</p>\n<p>Replies to this email are not read. Answer in KVC, under Threads: every question, dispute or fix notice is a numbered thread there, and KRC answers within two working days.</p>\n<p>KVC is not offered in every country. If its pages do not open from your network, ask for an exception at ban.kohirc.com (<a href=\"https://ban.kohirc.com\" rel=\"ugc\">https://ban.kohirc.com</a>).</p>\n<p>The Guide: how coordination on KVC works, step by step (<a href=\"https://kvc.bspider.io/guide\" rel=\"ugc\">https://kvc.bspider.io/guide</a>) Our vulnerability coordination guidelines (<a href=\"https://kvc.bspider.io/policy/coordination\" rel=\"ugc\">https://kvc.bspider.io/policy/coordination</a>) Our privacy policy (<a href=\"https://kvc.bspider.io/policy/privacy\" rel=\"ugc\">https://kvc.bspider.io/policy/privacy</a>)</p>\n<p>Scanned by Blue Spider This audit was produced by Blue Spider, Kohi Research Collective's zero-day engine.</p>\n<p>KVC, Kohi Vulnerability Coordination, run by Kohi Research Collective. You received this because validated findings about your software were filed with us.</p>\n</blockquote>\n",
+     "time": 1798015139,
+     "id": "u6lrzv"
+    },
+    {
+     "title": "Migrating off Gmail in 14 easy steps",
+     "url": "https://leahneukirchen.org/blog/archive/2026/12/migrating-off-gmail-in-14-easy-steps.html",
+     "score": 26,
+     "comments": 3,
+     "author": "fanf",
+     "tags": [
+      "email"
+     ],
+     "desc": "",
+     "time": 1798038725,
+     "id": "xmh070"
+    },
+    {
+     "title": "Predictive store forwarding on Zen 3",
+     "url": "https://hexrat.cc/pages/blog/2026_12_23",
+     "score": 15,
+     "comments": 1,
+     "author": "hexrat",
+     "tags": [
+      "compilers",
+      "hardware"
+     ],
+     "desc": "",
+     "time": 1798014008,
+     "id": "wpz5w2"
+    },
+    {
+     "title": "The Rising Cost of Securing hyper",
+     "url": "https://seanmonstar.com/blog/rising-cost-of-hyper-security/",
+     "score": 113,
+     "comments": 50,
+     "author": "dureuill",
+     "tags": [
+      "rust",
+      "security"
+     ],
+     "desc": "",
+     "time": 1797941154,
+     "id": "pejtxv"
+    },
+    {
+     "title": "Paged Out! Issue #10",
+     "url": "https://pagedout.institute/download/PagedOut_010.pdf",
+     "score": 12,
+     "comments": 1,
+     "author": "freddyb",
+     "tags": [
+      "pdf",
+      "release",
+      "security"
+     ],
+     "desc": "",
+     "time": 1798034385,
+     "id": "e22jbw"
+    },
+    {
+     "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+     "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+     "score": 29,
+     "comments": 19,
+     "author": "reverendpaco",
+     "tags": [
+      "compsci"
+     ],
+     "desc": "",
+     "time": 1797983577,
+     "id": "z1mpzo"
+    },
+    {
+     "title": "Spritely Goblins v0.19.0: End-to-end encrypted relays",
+     "url": "https://spritely.institute/news/spritely-goblins-v0-19-0-end-to-end-encrypted-relays.html",
+     "score": 58,
+     "comments": 6,
+     "author": "robinheghan",
+     "tags": [
+      "networking"
+     ],
+     "desc": "",
+     "time": 1797953420,
+     "id": "ykqvgb"
+    },
+    {
+     "title": "why c can get away with incomplete arrays being a \"real type\" but hare can't",
+     "url": "https://sebsite.pw/w/20260910-incompletearrays.html",
+     "score": 12,
+     "comments": 4,
+     "author": "seb",
+     "tags": [
+      "c",
+      "plt"
+     ],
+     "desc": "",
+     "time": 1797981125,
+     "id": "ydk2zi"
+    },
+    {
+     "title": "Standing on the shoulders of giants",
+     "url": "https://www.paulox.net/2026/12/23/standing-on-the-shoulders-of-giants/",
+     "score": 1,
+     "comments": 0,
+     "author": "pauloxnet",
+     "tags": [
+      "person",
+      "python",
+      "web"
+     ],
+     "desc": "",
+     "time": 1798055153,
+     "id": "rcikmo"
+    },
+    {
+     "title": "AI in programming languages theory: a position paper",
+     "url": "https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf",
+     "score": 53,
+     "comments": 33,
+     "author": "gasche",
+     "tags": [
+      "ai",
+      "pdf",
+      "plt"
+     ],
+     "desc": "",
+     "time": 1797915584,
+     "id": "azcrgi"
+    },
+    {
+     "title": "An 8-year-old Linux kernel flaw gives attackers root access",
+     "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
+     "score": 3,
+     "comments": 0,
+     "author": "dmc",
+     "tags": [
+      "linux",
+      "security"
+     ],
+     "desc": "",
+     "time": 1798041056,
+     "id": "v6qqea"
+    },
+    {
+     "title": "Executable PNGs for bare-metal Piet programs",
+     "url": "https://goliath32.com/blog/piet.html",
+     "score": 14,
+     "comments": 0,
+     "author": "goliath",
+     "tags": [
+      "art",
+      "osdev"
+     ],
+     "desc": "",
+     "time": 1797973379,
+     "id": "zlmtd2"
+    }
+   ]
+  }
+ },
+ "crypto": [
+  {
+   "id": "bitcoin",
+   "name": "BTC 比特币",
+   "cny": 315986,
+   "change": 0.45219491662657735
+  },
+  {
+   "id": "ethereum",
+   "name": "ETH 以太坊",
+   "cny": 10271.44,
+   "change": 1.3282119084871673
+  },
+  {
+   "id": "binancecoin",
+   "name": "BNB 币安币",
+   "cny": 3040.34,
+   "change": 0.6340838906128885
+  },
+  {
+   "id": "solana",
+   "name": "SOL",
+   "cny": 396.36,
+   "change": 1.207913912918765
+  },
+  {
+   "id": "ripple",
+   "name": "XRP 瑞波",
+   "cny": 5.19,
+   "change": 1.4384492527398485
+  },
+  {
+   "id": "dogecoin",
+   "name": "DOGE",
+   "cny": 0.333853,
+   "change": 0.47779696996028703
+  },
+  {
+   "id": "cardano",
+   "name": "ADA 艾达",
+   "cny": 0.855443,
+   "change": 1.2007272086330127
+  },
+  {
+   "id": "tron",
+   "name": "TRX 波场",
+   "cny": 1.9,
+   "change": 0.22634866092237246
+  }
+ ]
+}
